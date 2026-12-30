@@ -1,0 +1,3 @@
+*.db binary
+*.png binary
+*.tsv text eol=lf
