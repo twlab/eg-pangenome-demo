@@ -90,4 +90,8 @@ Download this repository with **Code → Download ZIP**, then extract it. The [e
 | A hosted graph fails to open | Check the [hosting and version requirements](reproduce.md#use-a-hosted-pair). Keep graph and index versions together. Try the local pair in step 6. |
 | Reopening a session loses the graph | Reopen the preset or select the files again. The tested build keeps the graph connection in the current tab. |
 
+## License
+
+This tutorial, its scripts and original examples are available under the [MIT License](LICENSE.txt). The bundled GBZ-base graph retains the [upstream MIT notice](example/LICENSE.txt) from Jouni Sirén and contributors. See [data and software credits](reproduce.md#data-and-software-credits) for the browser and external datasets.
+
 [Browser source](https://github.com/twlab/eg3) · [GBZ-base](https://github.com/jltsiren/gbz-base) · [Provenance and reproducibility](reproduce.md) · [Earlier 3D tutorial](https://github.com/lidaof/eg-3d-demo)
