@@ -1,74 +1,67 @@
 1
-00:00:00,000 --> 00:00:04,000
-Follow two paths through MICB
-You’ll pan and zoom a graph linked to the main browser.
+00:00:00,400 --> 00:00:03,800
+Let's follow two paths through MICB.
 
 2
-00:00:04,000 --> 00:00:09,000
-Start with Human (hg38)
-Use the Full browser. This example shows only the ruler above the graph.
+00:00:04,200 --> 00:00:08,600
+In the full browser, start with the human genome,
+hg38.
 
 3
-00:00:09,000 --> 00:00:12,000
-Open Apps
-Find it beside Tracks in the main toolbar.
+00:00:09,200 --> 00:00:11,700
+Open Apps, next to Tracks.
 
 4
-00:00:12,000 --> 00:00:16,000
-Choose Pangenome
-The graph panel opens at the bottom of the browser.
+00:00:12,200 --> 00:00:15,500
+Choose Pangenome. A panel opens below.
 
 5
-00:00:16,000 --> 00:00:22,000
-Choose Open at MICB under HPRC release 2
-This shortcut takes you to a 3,200-base window on chromosome 6.
+00:00:16,200 --> 00:00:21,600
+Under HPRC release two, choose Open at MICB.
 
 6
-00:00:22,000 --> 00:00:26,000
-Make room for the graph
-Drag the handle at the top of the panel upward.
+00:00:22,250 --> 00:00:25,600
+Drag the panel upwards to give the graph more
+space.
 
 7
-00:00:26,000 --> 00:00:32,000
-Read the three rows
-Gray is GRCh38. Teal and blue are the two haplotypes of HG00438.
+00:00:26,200 --> 00:00:31,600
+Grey marks the reference. Teal and blue show the
+two paths from one person.
 
 8
-00:00:32,000 --> 00:00:36,000
-Find the navigation guide
-Open the question mark in the panel header.
+00:00:32,200 --> 00:00:35,600
+Click the question mark for a guide to
+navigation.
 
 9
-00:00:36,000 --> 00:00:42,000
-Try the gestures in Linear, Tube or Variants
-Close the guide, then point inside a path.
+00:00:36,200 --> 00:00:41,550
+These gestures work in three views. Close the
+guide and point inside a path.
 
 10
-00:00:42,000 --> 00:00:46,000
-Drag left to see later positions
-Watch the proposed interval above the paths.
+00:00:42,150 --> 00:00:45,650
+Drag left to see later positions on the
+chromosome.
 
 11
-00:00:46,000 --> 00:00:49,000
-Release to move both views
-The ruler and graph will update together.
+00:00:46,150 --> 00:00:48,800
+Release, and both views move together.
 
 12
-00:00:49,000 --> 00:00:53,000
-Check the main search bar
-The start moved from 31,502,001 to 31,502,641 on chromosome 6.
+00:00:49,200 --> 00:00:52,450
+Check the new coordinates in the search bar.
 
 13
-00:00:53,000 --> 00:00:58,000
-Zoom around your pointer
-Scroll up to zoom in. Scroll down to zoom out.
+00:00:53,200 --> 00:00:57,600
+Zoom around your pointer. Scroll up to zoom in,
+and down to zoom out.
 
 14
-00:00:58,000 --> 00:01:03,000
-Return to the starting window
-Choose Go to MICB to restore the original interval.
+00:00:58,150 --> 00:01:02,650
+To restore the original window, choose Go to
+MICB.
 
 15
-00:01:03,000 --> 00:01:07,000
-Ready for the next comparison
-Keep HG00438#1 and HG00438#2 selected for the next lesson.
+00:01:03,200 --> 00:01:06,550
+Keep both paths selected for the next lesson.

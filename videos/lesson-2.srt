@@ -1,54 +1,50 @@
 1
-00:00:00,000 --> 00:00:05,000
-Which haplotype carries an A instead of G?
-On hg38, choose Open at MICB under HPRC release 2.
+00:00:00,450 --> 00:00:04,550
+At MICB, which path has an A instead of a G?
 
 2
-00:00:05,000 --> 00:00:09,000
-Choose Tube
-Follow each colored path against the gray reference.
+00:00:05,150 --> 00:00:08,600
+Choose Tube, and follow the two coloured paths.
 
 3
-00:00:09,000 --> 00:00:15,000
-Find the first bend in the teal path
-Only HG00438#1 bends here. Curve height does not give the size of the change.
+00:00:09,200 --> 00:00:14,550
+See that first bend in teal? It marks a
+difference. Its height doesn't tell you the size.
 
 4
-00:00:15,000 --> 00:00:19,000
-Switch to Variants
-Look at the same position in the first sample row.
+00:00:15,250 --> 00:00:18,700
+Switch to Variants and look at the same spot.
 
 5
-00:00:19,000 --> 00:00:24,000
-Hover over the first purple arc
-Purple marks a substitution. Read its position on the ruler.
+00:00:19,200 --> 00:00:23,600
+Hover over the first purple arc. Purple marks a
+substitution.
 
 6
-00:00:24,000 --> 00:00:30,000
-Read the change below the plot
-HG00438#1 carries A at hg38 chr6:31,502,371, where the reference has G.
+00:00:24,250 --> 00:00:29,400
+On the first path, the letter A takes the place
+of the letter G.
 
 7
-00:00:30,000 --> 00:00:34,000
-Click the arc to open Sequence
-Check both haplotypes at the highlighted column.
+00:00:30,200 --> 00:00:33,600
+Click the arc to open the sequence view.
 
 8
-00:00:34,000 --> 00:00:40,000
-Compare the highlighted bases
-From the top, the reference has G, the first path A and the second path G.
+00:00:34,250 --> 00:00:39,500
+Read down the highlighted column. G in the
+reference, then A, then G.
 
 9
-00:00:40,000 --> 00:00:46,000
-Each path has its own coordinates
-The same column maps to different contig positions on the two paths.
+00:00:41,350 --> 00:00:44,600
+The same column can have two different position
+numbers.
 
 10
-00:00:46,000 --> 00:00:52,000
-Look at CpG context
-The first path has CA instead of CG here. A lost CpG has no methylation value.
+00:00:46,250 --> 00:00:51,640
+On the first path, CA replaces CG. There's no CpG
+to measure here.
 
 11
-00:00:52,000 --> 00:00:56,000
-Return to Linear
-In the next lesson you’ll compare measured sites near an insertion.
+00:00:52,200 --> 00:00:55,600
+Return to Linear. Next, we'll compare
+methylation.

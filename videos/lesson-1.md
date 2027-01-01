@@ -1,68 +1,68 @@
 # 1. Open and navigate MICB
 
-[![Watch Open and navigate MICB](lesson-1.png)](https://www.youtube.com/watch?v=MvEncrdzBWA&list=PLURp6cXW8gkc&index=1)
+[![Watch Open and navigate MICB](lesson-1.png)](https://www.youtube.com/watch?v=2Y5aTrf1rWY&list=PLURp6cXW8gkc&index=1)
 
-[Play video](https://www.youtube.com/watch?v=MvEncrdzBWA&list=PLURp6cXW8gkc&index=1) · [MP4](lesson-1.mp4) · [All lessons](README.md) · [Download subtitles](lesson-1.srt)
+[Play narrated video](https://www.youtube.com/watch?v=2Y5aTrf1rWY&list=PLURp6cXW8gkc&index=1) · [MP4](lesson-1.mp4) · [All lessons](README.md) · [English captions (SRT)](lesson-1.srt)
 
-## Follow along
+## Step guide
 
-**[0:00](https://www.youtube.com/watch?v=MvEncrdzBWA&list=PLURp6cXW8gkc&index=1&t=0s) Follow two paths through MICB**
+**[0:00](https://www.youtube.com/watch?v=2Y5aTrf1rWY&list=PLURp6cXW8gkc&index=1&t=0s) Follow two paths through MICB**
 
 You’ll pan and zoom a graph linked to the main browser.
 
-**[0:04](https://www.youtube.com/watch?v=MvEncrdzBWA&list=PLURp6cXW8gkc&index=1&t=4s) Start with Human (hg38)**
+**[0:04](https://www.youtube.com/watch?v=2Y5aTrf1rWY&list=PLURp6cXW8gkc&index=1&t=4s) Start with Human (hg38)**
 
 Use the Full browser. This example shows only the ruler above the graph.
 
-**[0:09](https://www.youtube.com/watch?v=MvEncrdzBWA&list=PLURp6cXW8gkc&index=1&t=9s) Open Apps**
+**[0:09](https://www.youtube.com/watch?v=2Y5aTrf1rWY&list=PLURp6cXW8gkc&index=1&t=9s) Open Apps**
 
 Find it beside Tracks in the main toolbar.
 
-**[0:12](https://www.youtube.com/watch?v=MvEncrdzBWA&list=PLURp6cXW8gkc&index=1&t=12s) Choose Pangenome**
+**[0:12](https://www.youtube.com/watch?v=2Y5aTrf1rWY&list=PLURp6cXW8gkc&index=1&t=12s) Choose Pangenome**
 
 The graph panel opens at the bottom of the browser.
 
-**[0:16](https://www.youtube.com/watch?v=MvEncrdzBWA&list=PLURp6cXW8gkc&index=1&t=16s) Choose Open at MICB under HPRC release 2**
+**[0:16](https://www.youtube.com/watch?v=2Y5aTrf1rWY&list=PLURp6cXW8gkc&index=1&t=16s) Choose Open at MICB under HPRC release 2**
 
 This shortcut takes you to a 3,200-base window on chromosome 6.
 
-**[0:22](https://www.youtube.com/watch?v=MvEncrdzBWA&list=PLURp6cXW8gkc&index=1&t=22s) Make room for the graph**
+**[0:22](https://www.youtube.com/watch?v=2Y5aTrf1rWY&list=PLURp6cXW8gkc&index=1&t=22s) Make room for the graph**
 
 Drag the handle at the top of the panel upward.
 
-**[0:26](https://www.youtube.com/watch?v=MvEncrdzBWA&list=PLURp6cXW8gkc&index=1&t=26s) Read the three rows**
+**[0:26](https://www.youtube.com/watch?v=2Y5aTrf1rWY&list=PLURp6cXW8gkc&index=1&t=26s) Read the three rows**
 
 Gray is GRCh38. Teal and blue are the two haplotypes of HG00438.
 
-**[0:32](https://www.youtube.com/watch?v=MvEncrdzBWA&list=PLURp6cXW8gkc&index=1&t=32s) Find the navigation guide**
+**[0:32](https://www.youtube.com/watch?v=2Y5aTrf1rWY&list=PLURp6cXW8gkc&index=1&t=32s) Find the navigation guide**
 
 Open the question mark in the panel header.
 
-**[0:36](https://www.youtube.com/watch?v=MvEncrdzBWA&list=PLURp6cXW8gkc&index=1&t=36s) Try the gestures in Linear, Tube or Variants**
+**[0:36](https://www.youtube.com/watch?v=2Y5aTrf1rWY&list=PLURp6cXW8gkc&index=1&t=36s) Try the gestures in Linear, Tube or Variants**
 
 Close the guide, then point inside a path.
 
-**[0:42](https://www.youtube.com/watch?v=MvEncrdzBWA&list=PLURp6cXW8gkc&index=1&t=42s) Drag left to see later positions**
+**[0:42](https://www.youtube.com/watch?v=2Y5aTrf1rWY&list=PLURp6cXW8gkc&index=1&t=42s) Drag left to see later positions**
 
 Watch the proposed interval above the paths.
 
-**[0:46](https://www.youtube.com/watch?v=MvEncrdzBWA&list=PLURp6cXW8gkc&index=1&t=46s) Release to move both views**
+**[0:46](https://www.youtube.com/watch?v=2Y5aTrf1rWY&list=PLURp6cXW8gkc&index=1&t=46s) Release to move both views**
 
 The ruler and graph will update together.
 
-**[0:49](https://www.youtube.com/watch?v=MvEncrdzBWA&list=PLURp6cXW8gkc&index=1&t=49s) Check the main search bar**
+**[0:49](https://www.youtube.com/watch?v=2Y5aTrf1rWY&list=PLURp6cXW8gkc&index=1&t=49s) Check the main search bar**
 
 The start moved from 31,502,001 to 31,502,641 on chromosome 6.
 
-**[0:53](https://www.youtube.com/watch?v=MvEncrdzBWA&list=PLURp6cXW8gkc&index=1&t=53s) Zoom around your pointer**
+**[0:53](https://www.youtube.com/watch?v=2Y5aTrf1rWY&list=PLURp6cXW8gkc&index=1&t=53s) Zoom around your pointer**
 
 Scroll up to zoom in. Scroll down to zoom out.
 
-**[0:58](https://www.youtube.com/watch?v=MvEncrdzBWA&list=PLURp6cXW8gkc&index=1&t=58s) Return to the starting window**
+**[0:58](https://www.youtube.com/watch?v=2Y5aTrf1rWY&list=PLURp6cXW8gkc&index=1&t=58s) Return to the starting window**
 
 Choose Go to MICB to restore the original interval.
 
-**[1:03](https://www.youtube.com/watch?v=MvEncrdzBWA&list=PLURp6cXW8gkc&index=1&t=63s) Ready for the next comparison**
+**[1:03](https://www.youtube.com/watch?v=2Y5aTrf1rWY&list=PLURp6cXW8gkc&index=1&t=63s) Ready for the next comparison**
 
 Keep HG00438#1 and HG00438#2 selected for the next lesson.
 
