@@ -6,7 +6,7 @@
 
 Use the **Full** browser with **Apps → Pangenome** and the **HPRC release 2** shortcut. The [tested browser revision](https://github.com/twlab/eg3/tree/370baf58c441ed673e2f6c8b70b0eca41bc29854) has both. If your installation lacks either, [run the tested build](reproduce.md#run-the-tested-browser). You can follow the screenshots and [worked data](data/) without installing anything.
 
-**New exercise** · [Can two intervals contain 15 CpGs each but different sites?](boundaries.md) Explore a nearby 178 bp insertion in a newer Full build, or check the example table offline.
+**[Try the scored MICB exercise](boundaries.md#try-the-scored-example-offline)** · Why does the mean fall from 6.97% to 4.78% when both intervals contain 15 CpGs? Download [micb.html](micb.html) with **Download raw file** and open it locally. No installation, graph download or account is needed.
 
 ## 1. Open MICB
 
@@ -87,7 +87,7 @@ Download this repository with **Code → Download ZIP**, then extract it. The [e
 
 ## Follow the insertion boundary
 
-[Try the separate MICB insertion exercise](boundaries.md). Return to HPRC release 2 for this comparison. It uses a different window and a newer revision than steps 1–6.
+[Try the separate MICB insertion exercise](boundaries.md). Return to HPRC release 2 for this comparison. It uses a different window and a newer revision than steps 1–6. Compare the [scored sites](data/micb-scored.tsv) with the [sequence-only export](data/micb-boundaries.tsv) to see how the browser treats measured zero and missing data.
 
 ## Troubleshooting
 

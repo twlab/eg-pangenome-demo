@@ -1,6 +1,6 @@
 # Pangenome video guides
 
-[YouTube playlist](https://www.youtube.com/playlist?list=PLURp6cXW8gkc) · [Main walkthrough](../README.md) · [Boundary exercise](../boundaries.md)
+[YouTube playlist](https://www.youtube.com/playlist?list=PLURp6cXW8gkc) · [Main walkthrough](../README.md) · [Scored boundary exercise](../boundaries.md#try-the-scored-example-offline)
 
 Follow the two haplotypes of HG00438 through *MICB*. Each lesson pairs on-screen prompts with AI-generated English narration. Use the step guides to jump to a particular action and check your result.
 

@@ -79,7 +79,17 @@ The [script](data/verify_micb.py) applies each plotted edit to the 3,200-base GR
 
 HG00438#2 has three displayed changes in release 1 and two in release 2. The reconstructed 3,202 bases are identical. For HG00438#1 the two assembled sequences differ by one T in a run of 32 versus 31 Ts. The edit count alone cannot tell you whether the sequences differ.
 
+## Scored insertion exercise
+
+The offline [MICB lesson](micb.html) uses one-based donor coordinates on HG00438 haplotype 1, assembly GCA_018472595.2, contig CM089172.1. It combines the existing [sequence-only membership example](data/micb-boundaries.tsv) with the [17 percentages from Table 11](https://github.com/twlab/eg-pangenome-analysis/blob/87a38f569cb56c595a0f4f8a55f8c86483bc0f52/tables/table-11/input/cpg.tsv), originally measured with Oxford Nanopore and distributed through [UCSC GenArk](https://hgdownload.soe.ucsc.edu/hubs/GCA/018/472/595/GCA_018472595.2/contrib/hprc2annot/). The embedded TSV has SHA-256 `f233bcae8b8185b6b4707a70871faa7b7e4175e57c51b9b0fd7b09047d806b0d` including its final newline.
+
+Each slider step tests whether both C and G fall within the selected 178 bases. The mean weights each included cytosine equally and retains measured zeros. The [checker](boundaries.md#check-the-export-offline) reconstructs membership and verifies both unrounded means. With `--lesson`, it also checks the embedded input digest and each measurement. The lesson downloads use the [EG3 boundary export format](https://github.com/twlab/eg3/tree/48157de0fb082c424ac5072df1a84a0a91e732b7). All 18 downloaded files matched the corresponding archived browser exports byte for byte. The example starts from recorded placements and scores. Repeating this calculation does not reprocess reads or establish sequence equivalence elsewhere.
+
+Run `python3 data/test_boundaries.py` to check both examples and several error cases, including a score swap that preserves both means.
+
 ## Data and software credits
+
+We thank the Human Pangenome Reference Consortium (BioProject PRJNA730823) and the National Human Genome Research Institute for supporting this resource. See [HPRC data-use guidance](https://humanpangenome.org/data-use/) for attribution and responsible use.
 
 - The Human Pangenome Reference Consortium provides the [release 2 Minigraph-Cactus v2.1 GRCh38 graph](https://s3-us-west-2.amazonaws.com/human-pangenomics/index.html?prefix=pangenomes/freeze/release2/minigraph-cactus/v2.1/hprc-v2.1-mc-grch38/). WashU provides the [separate compact path index](https://github.com/twlab/eg3/blob/370baf58c441ed673e2f6c8b70b0eca41bc29854/docs/phase-19f.md).
 - The small example uses the HPRC release 1 subset distributed with [GBZ-base](https://github.com/jltsiren/gbz-base/tree/2b230632b370ec3fb4a789059abd26960f44cd88/test-data) by Jouni Sirén and contributors. The [database packaged with EG3](https://github.com/twlab/eg3/tree/370baf58c441ed673e2f6c8b70b0eca41bc29854/eg-browser/src/components/pangenome/example) and the [upstream license](example/LICENSE.txt) are included here. We generated the separate local index with gbz-pathindex.

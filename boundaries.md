@@ -4,6 +4,21 @@
 
 Two intervals on the same DNA can each contain 15 CpGs and still disagree about **which** 15. Try it on the first haplotype of HG00438 near *MICB*.
 
+## Try the scored example offline
+
+1. Open [micb.html](micb.html). On GitHub, choose **Download raw file** in the file toolbar and open the saved HTML in your browser. The whole exercise is in that one file.
+2. Click **Graph · 0 bp** to start at Minigraph–Cactus. You should see 15 CpGs and mean 5mC of 6.97%. Choose **Minigraph · −8 bp**. The count stays at 15, but the mean drops to 4.78%.
+3. Select a bar or an open circle to read its native cytosine coordinate and score. The arrow keys move between columns. The two rows of check marks show membership. Sites 1 and 2 are measured zeros. They replace sites 16 and 17, measured at 15.62% and 17.24%.
+4. Move the slider one base right to **−7 bp**, then to **−6 bp**. At which step does site 16 reappear? Use **Inspect all 17 CpGs** to check both ends. **Download selected TSV** saves the current comparison for the [Python check](#check-the-export-offline).
+
+[![Offline exercise with the graph and shifted mean side by side. The two entering sites are blue circles and the two leaving sites are orange bars.](img/Scored-boundaries.png)](micb.html)
+
+**What changed?** Only membership. The two departing values total about 32.86 percentage points. Both entering values are zero. Dividing the loss by 15 lowers the mean by 2.19 percentage points. The 13 sites inside every placement average 5.51%. The [worked table](data/micb-scored.tsv) uses the [17 public measurements](https://github.com/twlab/eg-pangenome-analysis/blob/87a38f569cb56c595a0f4f8a55f8c86483bc0f52/tables/table-11/input/cpg.tsv) also used in [Supplementary Table 11](https://github.com/twlab/eg-pangenome-analysis/tree/main/tables/table-11).
+
+The offline lesson uses one fixed donor path. Bars are equally spaced by site order. The 0 and −8 positions match the two observed donor intervals. The other 16 positions show what would happen under alternative placements. This page calculates the selected interval and scores locally. It does not open the graph or fetch a track.
+
+## Repeat the comparison in EG3
+
 Use the **Full** browser with [Boundaries](https://github.com/twlab/eg3/pull/304). The build pinned in the [original tutorial](README.md) predates this control. If your site lacks it, [check the example export](#check-the-export-offline) or [run the tested build](#run-the-tested-build).
 
 ## Find the insertion
@@ -30,7 +45,7 @@ Removing 178 bases at any start from **−8 through +9** leaves the same DNA. Th
 
 - **Circles** mark the 13 CpGs inside at every placement.
 - **Squares** mark the four that can cross a boundary. At −8, the two filled squares enter and the two hollow squares leave.
-- **NA** marks missing measurements. The screenshot and sample export use a build without a genome catalog. With a verified Oxford Nanopore track, each marker shows the methylation percentage at that same donor position. A measured zero counts. EG3 reports a mean only if the selected interval contains a pair and all 17 possible sites have measurements.
+- **NA** marks missing measurements. The EG3 screenshot above and [sequence-only export](data/micb-boundaries.tsv) use a build without a genome catalog. With a verified Oxford Nanopore track, each marker shows the methylation percentage at that same donor position. A measured zero counts. EG3 reports a mean only if the selected interval contains a pair and all 17 possible sites have measurements.
 
 From −8, focus the slider and press the right arrow key once. How many CpGs are inside now? Choose **Reset to graph** to return to zero. Changing the interval changes which positions contribute to its mean. Each site's measurement stays fixed.
 
@@ -38,18 +53,19 @@ From −8, focus the slider and press the right arrow key once. How many CpGs ar
 
 Return to **−8** and select **Export boundary CpGs**. The TSV records the original and selected intervals together. **Share view** remembers the reference boundary for recounting, so keep the TSV to retain your exact comparison.
 
-You can also use the [sequence-only export](data/micb-boundaries.tsv) from the screenshot. From the downloaded tutorial folder, run the [checker](data/check_boundaries.py) with Python 3.9 or newer. It uses only the standard library.
+From the downloaded tutorial folder, run the [checker](data/check_boundaries.py) with Python 3.9 or newer. It uses only the standard library. The first command checks the scored example against the 17 archived values. The second checks the sequence-only screenshot example, where no mean is available.
 
 ```sh
+python3 data/check_boundaries.py data/micb-scored.tsv --lesson
 python3 data/check_boundaries.py data/micb-boundaries.tsv
 ```
 
-Replace the second path with your own export to verify it. The checker reconstructs membership using the exported donor positions, verifies the flags and checks both means when scores are complete. It does not download or validate the underlying DNA or assay file.
+Replace the TSV path with your own file from any of the 18 shifts. Use `--lesson` only when checking the pinned scores. A different track version can supply other measurements. The checker reconstructs membership using the exported donor positions, verifies the flags and checks both means when scores are complete. It does not download or validate the underlying DNA or assay file.
 
 <details>
 <summary>Check your answer</summary>
 
-At −8 the cytosines at 31,450,339 and 31,450,343 enter. Those at 31,450,517 and 31,450,521 leave. Moving one base right to −7 excludes the first of the two new sites, leaving **14**. In the sample export, all 17 scores are unavailable and both means are blank.
+At −8 the cytosines at 31,450,339 and 31,450,343 enter. Those at 31,450,517 and 31,450,521 leave. Moving one base right to −7 excludes the first of the two new sites, leaving **14**. At −7 the final included base is the C at 31,450,517. Its G is outside, so the pair cannot count yet. At −6 the G comes inside, bringing the count back to 15 and the mean to 5.82%. In the sequence-only export all 17 scores are unavailable and both means are blank.
 
 </details>
 
