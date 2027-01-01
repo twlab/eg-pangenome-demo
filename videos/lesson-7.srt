@@ -1,0 +1,47 @@
+1
+00:00:00,300 --> 00:00:04,500
+In the epigenome view, click a shared blue site
+to pin it.
+
+2
+00:00:05,200 --> 00:00:09,600
+Choose Share View. The link remembers which site
+you selected.
+
+3
+00:00:10,200 --> 00:00:14,600
+Check the position and the order of the two
+paths.
+
+4
+00:00:15,200 --> 00:00:19,600
+Choose Copy Link. Opening it fetches the scores
+again from the source.
+
+5
+00:00:20,200 --> 00:00:23,700
+Choose Done, and keep the site pinned.
+
+6
+00:00:24,200 --> 00:00:28,650
+Choose Export Figure. Check both scores and their
+difference in the preview.
+
+7
+00:00:29,200 --> 00:00:33,550
+Download the vector image if you want to edit the
+labels later.
+
+8
+00:00:34,200 --> 00:00:37,700
+For a larger image, set the scale to three.
+
+9
+00:00:38,200 --> 00:00:42,630
+Choose Download PNG to save the image, then close
+the window.
+
+10
+00:00:43,200 --> 00:00:47,540
+Export the measurements too, so you can check the
+values later.

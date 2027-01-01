@@ -1,6 +1,6 @@
 # Compare two haplotypes in the WashU Epigenome Browser
 
-**Watch the [four-part narrated video guide](videos/)** · [YouTube playlist](https://www.youtube.com/playlist?list=PLURp6cXW8gkc) · [Analysis scripts](https://github.com/twlab/eg-pangenome-analysis)
+**Watch the [seven-part narrated video guide](videos/)** · [YouTube playlist](https://www.youtube.com/playlist?list=PLURp6cXW8gkc) · [Analysis scripts](https://github.com/twlab/eg-pangenome-analysis)
 
 **Which copy of the MICB region in sample HG00438 carries an A where hg38 has a G?** Open a 3,200-base window, follow both haplotypes through a human pangenome graph, then check your answer against a second graph release.
 

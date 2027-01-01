@@ -1,0 +1,48 @@
+1
+00:00:00,300 --> 00:00:04,680
+After counting walks, choose Methylation. Let's
+compare the two paths.
+
+2
+00:00:05,200 --> 00:00:09,600
+Enter the sample name shown here, and keep All
+Walks selected.
+
+3
+00:00:10,200 --> 00:00:14,600
+The first path has fifteen sites here. The direct
+route has none.
+
+4
+00:00:15,200 --> 00:00:19,600
+Hover over column three. The site exists, but the
+score hasn't loaded.
+
+5
+00:00:20,200 --> 00:00:23,600
+Choose Load One Profile to fetch those
+measurements.
+
+6
+00:00:24,200 --> 00:00:28,680
+Return to column three on the first path. Look
+above the grid.
+
+7
+00:00:29,160 --> 00:00:33,600
+Zero percent. That's an actual measurement at
+this position.
+
+8
+00:00:34,200 --> 00:00:37,600
+Now move straight down to the second path.
+
+9
+00:00:38,200 --> 00:00:42,550
+This path skips the site. There's no matching
+score to compare.
+
+10
+00:00:43,200 --> 00:00:47,600
+Choose Export Matrix. The table gives you one row
+for every cell.
