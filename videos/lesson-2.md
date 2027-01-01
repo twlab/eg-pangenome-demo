@@ -1,52 +1,52 @@
 # 2. Find a G to A substitution
 
-[![Watch Find a G to A substitution](lesson-2.png)](lesson-2.mp4)
+[![Watch Find a G to A substitution](lesson-2.png)](https://www.youtube.com/watch?v=974HkzR8G_A&list=PLURp6cXW8gkc&index=2)
 
-[Play video](lesson-2.mp4) · [MP4](lesson-2.mp4) · [All lessons](README.md) · [Download subtitles](lesson-2.srt)
+[Play video](https://www.youtube.com/watch?v=974HkzR8G_A&list=PLURp6cXW8gkc&index=2) · [MP4](lesson-2.mp4) · [All lessons](README.md) · [Download subtitles](lesson-2.srt)
 
 ## Follow along
 
-**0:00 Which haplotype carries an A instead of G?**
+**[0:00](https://www.youtube.com/watch?v=974HkzR8G_A&list=PLURp6cXW8gkc&index=2&t=0s) Which haplotype carries an A instead of G?**
 
 On hg38, choose Open at MICB under HPRC release 2.
 
-**0:05 Choose Tube**
+**[0:05](https://www.youtube.com/watch?v=974HkzR8G_A&list=PLURp6cXW8gkc&index=2&t=5s) Choose Tube**
 
 Follow each colored path against the gray reference.
 
-**0:09 Find the first bend in the teal path**
+**[0:09](https://www.youtube.com/watch?v=974HkzR8G_A&list=PLURp6cXW8gkc&index=2&t=9s) Find the first bend in the teal path**
 
 Only HG00438#1 bends here. Curve height does not give the size of the change.
 
-**0:15 Switch to Variants**
+**[0:15](https://www.youtube.com/watch?v=974HkzR8G_A&list=PLURp6cXW8gkc&index=2&t=15s) Switch to Variants**
 
 Look at the same position in the first sample row.
 
-**0:19 Hover over the first purple arc**
+**[0:19](https://www.youtube.com/watch?v=974HkzR8G_A&list=PLURp6cXW8gkc&index=2&t=19s) Hover over the first purple arc**
 
 Purple marks a substitution. Read its position on the ruler.
 
-**0:24 Read the change below the plot**
+**[0:24](https://www.youtube.com/watch?v=974HkzR8G_A&list=PLURp6cXW8gkc&index=2&t=24s) Read the change below the plot**
 
 HG00438#1 carries A at hg38 chr6:31,502,371, where the reference has G.
 
-**0:30 Click the arc to open Sequence**
+**[0:30](https://www.youtube.com/watch?v=974HkzR8G_A&list=PLURp6cXW8gkc&index=2&t=30s) Click the arc to open Sequence**
 
 Check both haplotypes at the highlighted column.
 
-**0:34 Compare the highlighted bases**
+**[0:34](https://www.youtube.com/watch?v=974HkzR8G_A&list=PLURp6cXW8gkc&index=2&t=34s) Compare the highlighted bases**
 
 From the top, the reference has G, the first path A and the second path G.
 
-**0:40 Each path has its own coordinates**
+**[0:40](https://www.youtube.com/watch?v=974HkzR8G_A&list=PLURp6cXW8gkc&index=2&t=40s) Each path has its own coordinates**
 
 The same column maps to different contig positions on the two paths.
 
-**0:46 Look at CpG context**
+**[0:46](https://www.youtube.com/watch?v=974HkzR8G_A&list=PLURp6cXW8gkc&index=2&t=46s) Look at CpG context**
 
 The first path has CA instead of CG here. A lost CpG has no methylation value.
 
-**0:52 Return to Linear**
+**[0:52](https://www.youtube.com/watch?v=974HkzR8G_A&list=PLURp6cXW8gkc&index=2&t=52s) Return to Linear**
 
 In the next lesson you’ll compare measured sites near an insertion.
 

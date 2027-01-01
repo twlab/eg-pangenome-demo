@@ -1,52 +1,52 @@
 # 3. Compare methylation on two haplotypes
 
-[![Watch Compare methylation on two haplotypes](lesson-3.png)](lesson-3.mp4)
+[![Watch Compare methylation on two haplotypes](lesson-3.png)](https://www.youtube.com/watch?v=E8bI-0bhL_M&list=PLURp6cXW8gkc&index=3)
 
-[Play video](lesson-3.mp4) · [MP4](lesson-3.mp4) · [All lessons](README.md) · [Download subtitles](lesson-3.srt)
+[Play video](https://www.youtube.com/watch?v=E8bI-0bhL_M&list=PLURp6cXW8gkc&index=3) · [MP4](lesson-3.mp4) · [All lessons](README.md) · [Download subtitles](lesson-3.srt)
 
 ## Follow along
 
-**0:00 Select Examples → MICB insertion**
+**[0:00](https://www.youtube.com/watch?v=E8bI-0bhL_M&list=PLURp6cXW8gkc&index=3&t=0s) Select Examples → MICB insertion**
 
 Start from HPRC release 2 on hg38. This example opens a nearby 500 bp window.
 
-**0:06 Check that Epigenome is active**
+**[0:06](https://www.youtube.com/watch?v=E8bI-0bhL_M&list=PLURp6cXW8gkc&index=3&t=6s) Check that Epigenome is active**
 
 Each row plots Oxford Nanopore methylation on that haplotype’s own sequence.
 
-**0:11 Find the shaded 178 bp insertion**
+**[0:11](https://www.youtube.com/watch?v=E8bI-0bhL_M&list=PLURp6cXW8gkc&index=3&t=11s) Find the shaded 178 bp insertion**
 
 The upper path contains extra DNA. Its purple sites are native to that path.
 
-**0:16 Hover over a purple site**
+**[0:16](https://www.youtube.com/watch?v=E8bI-0bhL_M&list=PLURp6cXW8gkc&index=3&t=16s) Hover over a purple site**
 
 Look at the readout above the two profiles.
 
-**0:20 A measured zero can have no partner**
+**[0:20](https://www.youtube.com/watch?v=E8bI-0bhL_M&list=PLURp6cXW8gkc&index=3&t=20s) A measured zero can have no partner**
 
 This site has 0% methylation on path 1. There is no matching CpG on path 2.
 
-**0:26 Move to a blue site beyond the insertion**
+**[0:26](https://www.youtube.com/watch?v=E8bI-0bhL_M&list=PLURp6cXW8gkc&index=3&t=26s) Move to a blue site beyond the insertion**
 
 Shared CpGs can be compared even when their screen positions differ.
 
-**0:31 Click to pin the comparison**
+**[0:31](https://www.youtube.com/watch?v=E8bI-0bhL_M&list=PLURp6cXW8gkc&index=3&t=31s) Click to pin the comparison**
 
 Try the shared site at hg38 chr6:31,498,756.
 
-**0:35 Read both native measurements**
+**[0:35](https://www.youtube.com/watch?v=E8bI-0bhL_M&list=PLURp6cXW8gkc&index=3&t=35s) Read both native measurements**
 
 Path 1 shows 57.14% and path 2 shows 65%. The labels give native C positions.
 
-**0:41 Check the order of subtraction**
+**[0:41](https://www.youtube.com/watch?v=E8bI-0bhL_M&list=PLURp6cXW8gkc&index=3&t=41s) Check the order of subtraction**
 
 EG3 subtracts path 2 from path 1. The difference is −7.86 percentage points.
 
-**0:47 Export CpGs for the whole window**
+**[0:47](https://www.youtube.com/watch?v=E8bI-0bhL_M&list=PLURp6cXW8gkc&index=3&t=47s) Export CpGs for the whole window**
 
 Keep the TSV for the native coordinates, measurement status and scores.
 
-**0:52 Try another site**
+**[0:52](https://www.youtube.com/watch?v=E8bI-0bhL_M&list=PLURp6cXW8gkc&index=3&t=52s) Try another site**
 
 Use the arrow keys to move the pin, or choose Unpin to follow the pointer.
 

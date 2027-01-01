@@ -9,9 +9,9 @@ The [build used for the videos](../boundaries.md#run-the-tested-build) includes 
 | Lesson | Try it | Duration |
 | --- | --- | --- |
 | [1. Open and navigate MICB](https://www.youtube.com/watch?v=MvEncrdzBWA&list=PLURp6cXW8gkc&index=1) | Resize the panel, drag, zoom and return to the original locus. [Transcript](lesson-1.md) | 1:07 |
-| [2. Find a G to A substitution](lesson-2.mp4) | Trace the first purple arc to its two native coordinates. [Transcript](lesson-2.md) | 0:56 |
-| [3. Compare methylation on two haplotypes](lesson-3.mp4) | Pin a shared CpG, read both native scores and export the window. [Transcript](lesson-3.md) | 0:57 |
-| [4. Test insertion boundaries with Walks](lesson-4.mp4) | Count paths and shift the insertion before exporting its CpGs. [Transcript](lesson-4.md) | 1:11 |
+| [2. Find a G to A substitution](https://www.youtube.com/watch?v=974HkzR8G_A&list=PLURp6cXW8gkc&index=2) | Trace the first purple arc to its two native coordinates. [Transcript](lesson-2.md) | 0:56 |
+| [3. Compare methylation on two haplotypes](https://www.youtube.com/watch?v=E8bI-0bhL_M&list=PLURp6cXW8gkc&index=3) | Pin a shared CpG, read both native scores and export the window. [Transcript](lesson-3.md) | 0:57 |
+| [4. Test insertion boundaries with Walks](https://www.youtube.com/watch?v=Db9JyPME88I&list=PLURp6cXW8gkc&index=4) | Count paths and shift the insertion before exporting its CpGs. [Transcript](lesson-4.md) | 1:11 |
 
 ## Recording notes
 
