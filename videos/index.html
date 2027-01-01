@@ -45,7 +45,13 @@ function show(id) {
   if (track) {
     track.mode=cc.checked?'showing':'hidden';
     for (const cue of Array.from(track.cues)) track.removeCue(cue);
-    for (const [start,end,words] of captions[id]) track.addCue(new VTTCue(start,end,words));
+    for (const [start,end,words] of captions[id]) {
+      const cue=new VTTCue(start,end,words);
+      // Leave the bottom instruction strip clear when player controls fade.
+      cue.snapToLines=false;
+      cue.line=64;
+      track.addCue(cue);
+    }
   }
   Array.from(nav.children).forEach((el,n)=>el.setAttribute('aria-current',String(n===id)));
   list.replaceChildren();
