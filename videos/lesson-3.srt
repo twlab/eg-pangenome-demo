@@ -1,54 +1,51 @@
 1
-00:00:00,000 --> 00:00:06,000
-Select Examples → MICB insertion
-Start from HPRC release 2 on hg38. This example opens a nearby 500 bp window.
+00:00:00,450 --> 00:00:05,600
+From Examples, choose the insertion at MICB. A
+smaller window opens.
 
 2
-00:00:06,000 --> 00:00:11,000
-Check that Epigenome is active
-Each row plots Oxford Nanopore methylation on that haplotype’s own sequence.
+00:00:06,200 --> 00:00:10,600
+In the epigenome view, each row shows methylation
+along a single path.
 
 3
-00:00:11,000 --> 00:00:16,000
-Find the shaded 178 bp insertion
-The upper path contains extra DNA. Its purple sites are native to that path.
+00:00:11,150 --> 00:00:15,700
+Find the shaded insertion. The purple sites
+belong to the upper path.
 
 4
-00:00:16,000 --> 00:00:20,000
-Hover over a purple site
-Look at the readout above the two profiles.
+00:00:16,200 --> 00:00:19,520
+Hover over one and look above the plot.
 
 5
-00:00:20,000 --> 00:00:26,000
-A measured zero can have no partner
-This site has 0% methylation on path 1. There is no matching CpG on path 2.
+00:00:20,200 --> 00:00:25,580
+Zero is a real measurement here. The other path
+has no matching CpG.
 
 6
-00:00:26,000 --> 00:00:31,000
-Move to a blue site beyond the insertion
-Shared CpGs can be compared even when their screen positions differ.
+00:00:26,200 --> 00:00:30,600
+Move to a blue site beyond the insertion. These
+sites are shared.
 
 7
-00:00:31,000 --> 00:00:35,000
-Click to pin the comparison
-Try the shared site at hg38 chr6:31,498,756.
+00:00:31,200 --> 00:00:34,600
+Click to pin the comparison on both paths.
 
 8
-00:00:35,000 --> 00:00:41,000
-Read both native measurements
-Path 1 shows 57.14% and path 2 shows 65%. The labels give native C positions.
+00:00:35,150 --> 00:00:40,600
+The first reads 57.14%. The second reads 65%.
 
 9
-00:00:41,000 --> 00:00:47,000
-Check the order of subtraction
-EG3 subtracts path 2 from path 1. The difference is −7.86 percentage points.
+00:00:41,160 --> 00:00:46,620
+First minus second gives a difference of minus
+7.86 percentage points.
 
 10
-00:00:47,000 --> 00:00:52,000
-Export CpGs for the whole window
-Keep the TSV for the native coordinates, measurement status and scores.
+00:00:47,200 --> 00:00:51,600
+Export the whole window to save the coordinates,
+measurement status and scores.
 
 11
-00:00:52,000 --> 00:00:57,000
-Try another site
-Use the arrow keys to move the pin, or choose Unpin to follow the pointer.
+00:00:52,150 --> 00:00:56,550
+Move the pin with the arrow keys, or choose Unpin
+to follow your pointer.
