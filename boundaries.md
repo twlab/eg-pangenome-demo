@@ -1,5 +1,7 @@
 # Which CpGs belong to the insertion?
 
+**Watch [lesson 3 on paired CpGs](videos/lesson-3.md) and [lesson 4 on insertion boundaries](videos/lesson-4.md).**
+
 Two intervals on the same DNA can each contain 15 CpGs and still disagree about **which** 15. Try it on the first haplotype of HG00438 near *MICB*.
 
 Use the **Full** browser with [Boundaries](https://github.com/twlab/eg3/pull/304). The build pinned in the [original tutorial](README.md) predates this control. If your site lacks it, [check the example export](#check-the-export-offline) or [run the tested build](#run-the-tested-build).
