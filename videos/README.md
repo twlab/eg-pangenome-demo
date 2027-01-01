@@ -8,7 +8,7 @@ Follow the two haplotypes of HG00438 through *MICB*. Each lesson pairs on-screen
 
 **Follow along.** Use Human (hg38) in the **Full** WashU Epigenome Browser and select **Apps → Pangenome → Open at MICB** under **HPRC release 2**.
 
-The [build used for the videos](../boundaries.md#run-the-tested-build) includes all four lessons’ controls. If your installation lacks them, follow the build instructions there. For lessons 3 and 4, also enable the public genome catalog as described on that page. You can use the step guides, screenshots and sequence-only example even if the public tracks are unavailable.
+The [build used for the videos](../boundaries.md#run-the-tested-build) includes the controls used in all seven lessons. If your installation lacks them, follow the build instructions there. For the methylation measurements in lessons 3, 4, 6 and 7, enable the public genome catalog as described on that page. You can use the step guides, screenshots and sequence-only example even if the public tracks are unavailable.
 
 | Lesson | Try it | Duration |
 | --- | --- | --- |
@@ -16,6 +16,9 @@ The [build used for the videos](../boundaries.md#run-the-tested-build) includes 
 | [2. Find a G to A substitution](https://www.youtube.com/watch?v=k1_RM6h8TBg&list=PLURp6cXW8gkc&index=2) | Trace the first purple arc to its two native coordinates. [Step guide](lesson-2.md) | 0:56 |
 | [3. Compare methylation on two haplotypes](https://www.youtube.com/watch?v=K9sVnnm_qIg&list=PLURp6cXW8gkc&index=3) | Pin a shared CpG, read both native scores and export the window. [Step guide](lesson-3.md) | 0:57 |
 | [4. Test insertion boundaries with Walks](https://www.youtube.com/watch?v=M3dBtrKrhIE&list=PLURp6cXW8gkc&index=4) | Count paths and shift the insertion before exporting its CpGs. [Step guide](lesson-4.md) | 1:11 |
+| [5. Count support for a graph walk](https://www.youtube.com/watch?v=GaKUXsaRk0E&list=PLURp6cXW8gkc&index=5) | Compare the number of paths through one node with the number that follow the entire walk. [Step guide](lesson-5.md) | 0:47 |
+| [6. Read the methylation heatmap](https://www.youtube.com/watch?v=avNT6DJa6YI&list=PLURp6cXW8gkc&index=6) | Distinguish a measured zero from an unloaded score and an absent CpG, then export the matrix. [Step guide](lesson-6.md) | 0:48 |
+| [7. Share a pinned CpG and export a figure](https://www.youtube.com/watch?v=T1jBEpO8DWM&list=PLURp6cXW8gkc&index=7) | Copy a link to a shared CpG and save the figure and its measurements. [Step guide](lesson-7.md) | 0:48 |
 
 ## Recording notes
 

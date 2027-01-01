@@ -1,0 +1,44 @@
+1
+00:00:00,300 --> 00:00:04,580
+How many paths carry this insertion? From the
+example, open Walks.
+
+2
+00:00:05,200 --> 00:00:09,600
+Leave the position as it is, and choose Count
+Walks.
+
+3
+00:00:10,200 --> 00:00:15,650
+There are nine routes through this region.
+Ninety-seven paths carry extra DNA.
+
+4
+00:00:16,250 --> 00:00:20,600
+The second path takes the direct route, skipping
+the insertion.
+
+5
+00:00:21,200 --> 00:00:25,650
+Follow the first path across. Just thirty-two
+take this exact route.
+
+6
+00:00:26,200 --> 00:00:30,550
+Click the cell marked three. This node is three
+bases long.
+
+7
+00:00:31,150 --> 00:00:35,700
+Sixty-three paths pass through this node. Why is
+that number higher?
+
+8
+00:00:36,200 --> 00:00:41,620
+Look down the highlighted column. Several routes
+pass through the very same node.
+
+9
+00:00:42,200 --> 00:00:46,500
+Choose Export Walks to save the count for each
+route in this graph.
