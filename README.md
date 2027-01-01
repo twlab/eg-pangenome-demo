@@ -1,5 +1,7 @@
 # Compare two haplotypes in the WashU Epigenome Browser
 
+**Watch the [four-part video guide](videos/)** · [YouTube playlist](https://www.youtube.com/playlist?list=PLURp6cXW8gkc) · [Analysis scripts](https://github.com/twlab/eg-pangenome-analysis)
+
 **Which copy of the MICB region in sample HG00438 carries an A where hg38 has a G?** Open a 3,200-base window, follow both haplotypes through a human pangenome graph, then check your answer against a second graph release.
 
 Use the **Full** browser with **Apps → Pangenome** and the **HPRC release 2** shortcut. The [tested browser revision](https://github.com/twlab/eg3/tree/370baf58c441ed673e2f6c8b70b0eca41bc29854) has both. If your installation lacks either, [run the tested build](reproduce.md#run-the-tested-browser). You can follow the screenshots and [worked data](data/) without installing anything.
