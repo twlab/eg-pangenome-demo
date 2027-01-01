@@ -4,6 +4,8 @@
 
 [Play narrated video](https://www.youtube.com/watch?v=M3dBtrKrhIE&list=PLURp6cXW8gkc&index=4) · [MP4](lesson-4.mp4) · [All lessons](README.md) · [English captions (SRT)](lesson-4.srt)
 
+**[Try all 18 shifts with measured scores](../boundaries.md#try-the-scored-example-offline)** · Open the [single-file exercise](../micb.html) locally and compare the 15 CpGs at 0 and −8 bp.
+
 ## Step guide
 
 **[0:00](https://www.youtube.com/watch?v=M3dBtrKrhIE&list=PLURp6cXW8gkc&index=4&t=0s) Can the same CpG count hide a change?**

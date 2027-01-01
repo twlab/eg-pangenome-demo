@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Which CpGs count? · WashU Epigenome Browser</title>
+<style>
+:root{color-scheme:light;--ink:#132e42;--dim:#485f71;--rule:#d7e1e5;--teal:#007267;--blue:#225eaf;--orange:#ac480e;--pad:clamp(14px,3vw,28px);--axis:82px}
+*{box-sizing:border-box}
+body{margin:0;background:#f5f8f9;color:var(--ink);font:15px/1.48 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+header{background:white;border-bottom:1px solid var(--rule)}
+nav,main{width:min(980px,94%);margin:auto}
+nav,.row,.group,.brand,.key{display:flex;align-items:center;gap:10px}
+nav,.row{justify-content:space-between}
+nav{min-height:56px;font-size:14px}
+.brand{font-weight:700;letter-spacing:-.02em}
+main{margin:30px auto}
+h1{font-size:clamp(25px,4vw,36px);line-height:1.18;letter-spacing:-.036em;margin:4px 0 6px}
+h2{font-size:16px;letter-spacing:-.015em;margin:0}
+p{margin:0;color:var(--dim)}
+a{color:var(--blue);text-underline-offset:3px}
+nav a{font-weight:600;text-decoration:none}
+nav a:hover{text-decoration:underline}
+button,summary{font:inherit;color:inherit;cursor:pointer}
+button{background:white;border:1px solid #becdd3;border-radius:7px;font-weight:600;padding:7px 12px;font-size:14px}
+button:hover,summary:hover{background:#f0f6f7}
+:focus-visible{outline:3px solid #3677d6;outline-offset:2px}
+button:disabled{color:#98a9b1;background:#f3f6f7;cursor:default}
+.kicker{font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:12px;color:var(--teal)}
+article{background:white;border:1px solid var(--rule);border-radius:14px;margin:22px 0 15px;box-shadow:0 4px 18px #13354408}
+.top{padding:19px var(--pad) 16px}
+.preset{display:flex;gap:6px}
+.preset button[aria-pressed=true]{color:#fff;background:var(--teal);border-color:var(--teal)}
+#shift{color:var(--teal);font-size:20px;min-width:61px}
+.range{display:grid;grid-template-columns:38px 1fr 38px;align-items:start;gap:16px;margin:13px 0 0}
+.range button{padding:0;height:36px;font-size:20px}
+input{accent-color:var(--teal);width:100%;height:34px;margin:0;cursor:pointer;display:block}
+.ticks{position:relative;display:flex;justify-content:space-between;font-size:12px;color:var(--dim);line-height:1}
+.ticks b{position:absolute;left:47.06%;transform:translateX(-50%);font-weight:500}
+#rangeText{font-size:13px;margin-top:3px}
+.values{display:grid;grid-template-columns:1fr 1fr .85fr;border-block:1px solid var(--rule);background:#f8fafb}
+.values>div{padding:13px var(--pad)}
+.values>div+div{border-left:1px solid var(--rule)}
+.values>div:nth-child(2){background:#edf8f6;color:#005e57}
+.values span{font-size:13px;font-weight:600;display:block}
+.values strong{font-size:clamp(22px,3.3vw,30px);letter-spacing:-.035em;line-height:1.4}
+.values small{font-size:13px;color:var(--dim);display:block}
+.plot{padding:20px var(--pad) 14px}
+.key{flex-wrap:wrap;gap:6px 15px;font-size:13px}
+.key span:before{content:"";width:10px;height:10px;display:inline-block;margin-right:5px;border-radius:2px;background:var(--color)}
+.shared{--color:var(--teal)}.added{--color:var(--blue)}.removed{--color:var(--orange)}.outside{--color:#b3c2c9}
+#chart{display:grid;grid-template-columns:var(--axis) repeat(17,1fr);margin:16px 0 8px;position:relative;isolation:isolate;--height:124px}
+.axis,.site{display:grid;grid-template-rows:var(--height) 23px 23px 23px;align-items:center;font-size:12px}
+.axis{font-weight:600}
+.axis .grid{height:100%;display:flex;flex-direction:column;justify-content:space-between;color:var(--dim);font-weight:400;text-align:right;padding-right:9px}
+.grid span{line-height:0}
+.grid span:after{content:"";position:absolute;left:var(--axis);right:0;border-top:1px dashed var(--rule);z-index:-1}
+.grid span:last-child:after{border-top-style:solid}
+.site{border:0;padding:0;background:none;border-radius:0;min-width:0;position:relative}
+.site:hover,.site[aria-pressed=true]{background:#19394b09}
+.stem{align-self:end;justify-self:center;background:var(--color);height:var(--value);width:min(44%,20px);border-radius:3px 3px 0 0}
+.zero{width:10px;height:10px;background:white;border:2px solid var(--color);transform:translateY(4px);border-radius:50%}
+.num{color:var(--dim);font-weight:400}
+.flag{margin:1px;line-height:19px;border-radius:3px;background:#f1f4f5;color:#718491;font-weight:700}
+.flag.on{color:var(--color);background:color-mix(in srgb,var(--color) 13%,white)}
+#site{padding:7px 12px;background:#f2f6f7;border-radius:6px;font-size:14px;min-height:35px}
+.note{margin-top:12px}
+.note b{color:var(--ink)}
+details{border-top:1px solid var(--rule)}
+summary{padding:14px var(--pad);font-weight:600}
+table{border-collapse:collapse;width:100%;font-size:14px;text-align:right}
+th,td{border-top:1px solid #e4eaed;padding:7px 5px}
+th:first-child,td:first-child{text-align:left}
+td:last-child{color:var(--color);font-weight:600}
+td.outside{color:var(--dim)}
+.scroll{overflow-x:auto;padding:0 var(--pad) 12px}
+footer{padding:4px 2px 20px;color:var(--dim);font-size:13px}
+footer p+p{margin-top:8px}
+#save{display:flex;align-items:center;gap:7px;color:var(--blue);border:none}
+#save svg{width:16px}
+#intro{max-width:78ch}
+@media(max-width:700px){
+:root{--axis:62px}
+body{font-size:14px}
+nav{font-size:12px;min-height:48px}
+main{margin-top:20px}
+.top>.row,.plot>.row{align-items:flex-start;flex-direction:column}
+.preset{width:100%}.preset button{flex:1}
+.values>div{padding:11px 8px}
+.values span,.values small{font-size:12px}
+.key{font-size:12px;gap:4px 8px}
+.axis,.site{font-size:11px}
+#chart{--height:105px}
+#site,table{font-size:12px}
+.range{gap:10px}
+#save{padding-left:0;white-space:nowrap}
+}
+@media(max-width:480px){
+:root{--axis:45px;--pad:10px}
+nav .optional,.wide{display:none}
+.site{font-size:10px}
+.axis{font-size:10px}
+.axis .grid{padding-right:5px}
+.zero{width:8px;height:8px}
+.values strong{font-size:20px}
+.values small{overflow-wrap:anywhere}
+.flag{margin:.5px}
+.preset button{font-size:13px;padding-inline:5px}
+h2{font-size:15px}
+details summary{font-size:13px}
+}
+</style>
+</head>
+<body>
+<header><nav>
+<div class="brand"><svg width="32" height="28" viewBox="0 0 36 28" fill="none" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M2 17H8C15 17 12 5 19 5S23 17 29 17H34" stroke="#007267"/><path d="M2 12H8C15 12 12 24 19 24S23 12 29 12H34" stroke="#225eaf"/></svg>WashU Epigenome Browser</div>
+<a href="https://www.youtube.com/watch?v=M3dBtrKrhIE&amp;list=PLURp6cXW8gkc&amp;index=4" target="_blank" rel="noopener"><span class="optional">Watch </span>Lesson 4 ↗</a>
+</nav></header>
+<main>
+<p class="kicker">HPRC release 2 &nbsp; / &nbsp; HG00438#1 &nbsp; / &nbsp; MICB</p>
+<h1>Which CpGs count?</h1>
+<p id="intro">Move the boundary of a 178 bp insertion. All 17 methylation measurements stay fixed. Watch what happens to the mean when different CpGs fall inside.</p>
+<noscript>Enable JavaScript to explore the 18 positions, or use the worked example in boundaries.md.</noscript>
+<article>
+<div class="top">
+  <div class="row">
+    <div><div class="group"><label for="slider"><b>Boundary shift</b></label><strong id="shift"></strong></div>
+      <p id="rangeText"></p></div>
+    <div class="preset">
+      <button data-bp="0">Graph · 0 bp</button>
+      <button data-bp="-8">Minigraph · −8 bp</button>
+    </div>
+  </div>
+  <div class="range">
+    <button id="prev" aria-label="Shift one base left">−</button>
+    <div><input id="slider" type="range" min="-8" max="9" step="1" value="-8" aria-describedby="rule">
+      <div class="ticks" aria-hidden="true"><span>−8 bp</span><b>0</b><span>+9 bp</span></div>
+    </div>
+    <button id="next" aria-label="Shift one base right">+</button>
+  </div>
+</div>
+<div class="values" aria-live="polite" aria-atomic="true">
+  <div><span>Graph mean</span><strong id="base"></strong><small id="baseCount"></small></div>
+  <div><span>Selected mean</span><strong id="selected"></strong><small id="count"></small></div>
+  <div><span>Difference</span><strong id="delta"></strong><small>percentage points</small></div>
+</div>
+<section class="plot">
+  <div class="row"><h2>ONT methylation <span class="wide">by CpG </span>· 5mC</h2>
+    <div class="key"><span class="shared">In both</span><span class="added">Entered</span><span class="removed">Left</span><span class="outside">Outside both</span></div>
+  </div>
+  <div id="chart" role="group" aria-label="17 CpGs in donor order. Choose a site or use the arrow keys to inspect it.">
+    <div class="axis" aria-hidden="true"><div class="grid"><span>20%</span><span>15%</span><span>10%</span><span>5%</span><span>0%</span></div><span>Site</span><span>Graph</span><span>Selected</span></div>
+  </div>
+  <div id="site" aria-live="polite"></div>
+  <p class="note" id="finding"></p>
+</section>
+<details>
+  <summary>Inspect all 17 CpGs on CM089172.1</summary>
+  <div class="scroll">
+    <p id="interval"></p>
+    <table><thead><tr><th>Site</th><th>Native C</th><th>5mC</th><th>Graph</th><th>Selected</th><th>Change</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+  </div>
+</details>
+</article>
+<div class="row" style="flex-wrap:wrap">
+  <p>Try <b>−7 bp</b>, then <b>−6 bp</b>. Which CpG comes back?</p>
+  <button id="save"><svg viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.8" fill="none" aria-hidden="true"><path d="M10 1v12m-5-5 5 5 5-5M3 13v5h14v-5"/></svg>Download selected TSV</button>
+</div>
+<footer>
+  <p id="rule">Each column is a CpG in sequence order. Spacing is uniform. Open circles mark measured zeros. Both bases must fit inside the interval. The mean weights every included site equally. Coordinates are one-based and inclusive.</p>
+  <p>Removing any of the 18 intervals leaves identical donor DNA. Two starts match observed graphs, Minigraph–Cactus v2.1 at 0 and the UCSD Minigraph overview at −8. The other starts test possible placements. The hg38 anchor in this exercise stays at chr6:31,498,631.</p>
+  <p>This offline exercise reconstructs EG3 exports from <a href="https://github.com/twlab/eg-pangenome-analysis/blob/87a38f569cb56c595a0f4f8a55f8c86483bc0f52/tables/table-11/input/cpg.tsv">17 public ONT values</a> on GCA_018472595.2. We thank the <a href="https://humanpangenome.org/data-use/">Human Pangenome Reference Consortium</a> (PRJNA730823), NHGRI and UCSC GenArk.
+  <a href="https://github.com/twlab/eg-pangenome-demo/blob/main/boundaries.md">Open the full exercise ↗</a></p>
+</footer>
+</main>
+<script type="text/plain" id="scores">native_c_1based	ont_5mc_percent
+31450339	0
+31450343	0
+31450376	7.139999866485596
+31450384	3.3299999237060547
+31450392	0
+31450401	8
+31450408	8
+31450421	0
+31450429	0
+31450453	4.349999904632568
+31450461	6.900000095367432
+31450485	3.569999933242798
+31450505	3.119999885559082
+31450509	10
+31450515	17.239999771118164
+31450517	15.619999885559082
+31450521	17.239999771118164</script>
+<script>
+'use strict';
+const byId = id => document.getElementById(id);
+const sites = byId('scores').textContent.trim().split('\n').slice(1).map(line => {
+  const [c, score] = line.split('\t');
+  return {c:Number(c), score:Number(score)};
+});
+const start=31450347, lengthBP=178, slider=byId('slider');
+// All donor coordinates are one-based. Require both C and G to fall in the window.
+const inside = (c,shift) => start+shift<=c && c+1<start+shift+lengthBP;
+const selectedAt = shift => sites.filter(({c}) => inside(c,shift));
+const graph=selectedAt(0);
+const average = group => group.reduce((sum,s)=>sum+s.score,0)/group.length;
+const percent = x => x.toFixed(2)+'%';
+const signed = x => (x<0?'−':x>0?'+':'')+Math.abs(x);
+const position = n => n.toLocaleString('en-US');
+const interval = s => position(start+s)+'–'+position(start+s+lengthBP-1);
+const statusOf = (c,s) => inside(c,0) ? (inside(c,s)?'shared':'removed') : (inside(c,s)?'added':'outside');
+const names={shared:'In both',removed:'Left',added:'Entered',outside:'Outside both'};
+let active=0;
+function inspect(i) {
+  active=i;
+  const {c,score}=sites[i];
+  for (const [n,button] of columns.entries()) {
+    button.setAttribute('aria-pressed',String(i===n));
+    button.tabIndex=i===n?0:-1;
+  }
+  byId('site').textContent='Site '+(i+1)+' · C at '+position(c)+' · '+percent(score)+' · '+names[statusOf(c,+slider.value)];
+}
+const columns=sites.map(({score},i)=>{
+  const col=document.createElement('button');
+  col.innerHTML='<span class="stem'+(score===0?' zero':'')+'"></span><span class="num">'+(i+1)+'</span><span></span><span></span>';
+  col.style.setProperty('--value',score*5+'%');
+  col.addEventListener('click',()=>inspect(i));
+  col.addEventListener('keydown',event=>{
+    if (!['ArrowLeft','ArrowRight','Home','End'].includes(event.key)) return;
+    event.preventDefault();
+    const next=event.key==='Home'?0:event.key==='End'?sites.length-1:i+(event.key==='ArrowLeft'?-1:1);
+    if (columns[next]) {inspect(next);columns[next].focus();}
+  });
+  byId('chart').append(col);
+  return col;
+});
+function render() {
+  const s=+slider.value, selected=selectedAt(s);
+  const diff=average(selected)-average(graph);
+  byId('shift').textContent=signed(s)+' bp';
+  slider.setAttribute('aria-valuetext',signed(s)+' base pairs from graph');
+  byId('prev').disabled=s===-8;
+  byId('next').disabled=s===9;
+  for (const button of document.querySelectorAll('[data-bp]')) button.setAttribute('aria-pressed',String(+button.dataset.bp===s));
+  byId('base').textContent=percent(average(graph));
+  byId('selected').textContent=percent(average(selected));
+  byId('baseCount').textContent=graph.length+' CpGs';
+  byId('count').textContent=selected.length+' CpGs';
+  byId('delta').textContent=(diff<0?'−':diff>0?'+':'')+Math.abs(diff).toFixed(2);
+  byId('rangeText').textContent='CM089172.1 · '+interval(s);
+  byId('interval').textContent='Graph '+interval(0)+' · Selected '+interval(s);
+  const rows=byId('rows');
+  rows.replaceChildren();
+  sites.forEach(({c,score},i)=>{
+    const kind=statusOf(c,s), col=columns[i];
+    col.className='site '+kind;
+    col.title='Site '+(i+1)+' · C at '+position(c)+' · '+percent(score)+' · '+names[kind];
+    col.setAttribute('aria-label',col.title);
+    const flags=[inside(c,0),inside(c,s)];
+    flags.forEach((on,n)=>{
+      const flag=col.children[2+n];
+      flag.className='flag'+(on?' on':'');
+      flag.textContent=on?'✓':'–';
+    });
+    const row=rows.insertRow();
+    for (const value of [i+1,position(c),percent(score),...flags.map(x=>x?'Yes':'No'),names[kind]]) row.insertCell().textContent=value;
+    row.lastElementChild.className=kind;
+  });
+  const entered=selected.filter(site=>!graph.includes(site));
+  const left=graph.filter(site=>!selected.includes(site));
+  const values=group=>group.map(site=>percent(site.score)).join(' and ');
+  const finding=byId('finding');
+  if (s===-8) finding.innerHTML='<b>Same count, different mean.</b> Two measured zeros enter. Sites at '+values(left)+' leave. The other 13 measurements stay in both intervals.';
+  else if (s===0) finding.innerHTML='<b>This is the graph placement.</b> Select −8 bp to compare it with Minigraph.';
+  else if (!entered.length && !left.length) finding.innerHTML='<b>Same sites, same mean.</b> The boundary moved without crossing a CpG.';
+  else if (s===-7) finding.innerHTML='<b>14 sites remain.</b> Compared with −8 bp, the first zero is now outside. The cytosine at 31,450,517 is inside, but its G is still outside. Move one more base right to include it.';
+  else if (entered.length) finding.innerHTML='<b>One site exchanged.</b> A measured zero replaces '+values(left)+'. The count stays at 15.';
+  else finding.innerHTML='<b>One site left.</b> The interval excludes the CpG measured at '+values(left)+'. No new site enters.';
+  inspect(active);
+}
+slider.addEventListener('input',render);
+byId('prev').onclick=()=>{slider.stepDown();render();};
+byId('next').onclick=()=>{slider.stepUp();render();};
+for(const button of document.querySelectorAll('[data-bp]')) button.onclick=()=>{slider.value=button.dataset.bp;render();};
+byId('save').onclick=()=>{
+  const s=+slider.value;
+  // Keep the column order and full-precision values used in EG3's TSV.
+  const header='graph_sha256\treference\tinsertion_after_1based\tleft_flank\tright_flank\tsample_haplotype\tassembly\tnative_contig\torientation\tgraph_start_1based\tgraph_end_inclusive\tmin_shift_bp\tmax_shift_bp\tshift_bp\tselected_start_1based\tselected_end_inclusive\tnative_C_1based\tnative_G_1based\tmembership\tin_graph_interval\tin_selected_interval\tstatus\tONT_5mC_percent\tgraph_mean_percent\tselected_mean_percent\tsource';
+  const lines=sites.map(({c,score})=>[
+    'a5d9a9ec9f4e56f553741de8b5baf9538ef2d7e4a17493f596b145df97c8e8dd','chr6',31498631,
+    '163263372+','163263382+','HG00438#1','GCA_018472595.2','CM089172.1','+',
+    start,start+lengthBP-1,-8,9,s,start+s,start+s+lengthBP-1,c,c+1,
+    inside(c,-8)&&inside(c,9)?'stable':'boundary-dependent',inside(c,0),inside(c,s),
+    'measured',score,average(graph),average(selectedAt(s)),
+    'https://hgdownload.soe.ucsc.edu/hubs/GCA/018/472/595/GCA_018472595.2/contrib/hprc2annot/methylation.bw'
+  ].join('\t'));
+  const link=document.createElement('a');
+  link.download='micb-s'+s+'.tsv';
+  link.href=URL.createObjectURL(new Blob([[header,...lines].join('\n')+'\n'],{type:'text/tab-separated-values'}));
+  link.click();
+  setTimeout(()=>URL.revokeObjectURL(link.href),10000);
+};
+render();
+</script>
+</body>
+</html>
