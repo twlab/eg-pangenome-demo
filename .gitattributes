@@ -1,3 +1,5 @@
 *.db binary
 *.png binary
 *.tsv text eol=lf
+# Empty measurement fields at the end of this sequence-only export are significant.
+data/micb-boundaries.tsv whitespace=-blank-at-eol

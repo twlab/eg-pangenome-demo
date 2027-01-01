@@ -4,6 +4,8 @@
 
 Use the **Full** browser with **Apps → Pangenome** and the **HPRC release 2** shortcut. The [tested browser revision](https://github.com/twlab/eg3/tree/370baf58c441ed673e2f6c8b70b0eca41bc29854) has both. If your installation lacks either, [run the tested build](reproduce.md#run-the-tested-browser). You can follow the screenshots and [worked data](data/) without installing anything.
 
+**New exercise** · [Can two intervals contain 15 CpGs each but different sites?](boundaries.md) Explore a nearby 178 bp insertion in a newer Full build, or check the example table offline.
+
 ## 1. Open MICB
 
 1. Choose **Human (hg38)** in the genome picker. Use a single chromosome view.
@@ -80,6 +82,10 @@ Download this repository with **Code → Download ZIP**, then extract it. The [e
 ![The reference chooser links the GRCh38#0 path in the local graph to hg38.](img/Reference.png)
 
 [Build the index yourself](reproduce.md#rebuild-the-small-example) with [gbz-pathindex](https://github.com/twlab/gbz-pathindex), or [inspect the exact data sources and checksums](data/inputs.json).
+
+## Follow the insertion boundary
+
+[Try the separate MICB insertion exercise](boundaries.md). Return to HPRC release 2 for this comparison. It uses a different window and a newer revision than steps 1–6.
 
 ## Troubleshooting
 
