@@ -4,11 +4,13 @@
 
 [Play narrated video](https://www.youtube.com/watch?v=K9sVnnm_qIg&list=PLURp6cXW8gkc&index=3) · [MP4](lesson-3.mp4) · [All lessons](README.md) · [English captions (SRT)](lesson-3.srt)
 
+**Try it live.** Open the [MICB insertion][live] in **Epigenome**. If a site is already pinned, choose **Unpin** before hovering over the insertion.
+
 ## Step guide
 
 **[0:00](https://www.youtube.com/watch?v=K9sVnnm_qIg&list=PLURp6cXW8gkc&index=3&t=0s) Select Examples → MICB insertion**
 
-Start from HPRC release 2 on hg38. This example opens a nearby 500 bp window.
+The recording uses the **Examples** menu inside the graph. The same 500 bp window opens at hg38 `chr6:31498401-31498900`.
 
 **[0:06](https://www.youtube.com/watch?v=K9sVnnm_qIg&list=PLURp6cXW8gkc&index=3&t=6s) Check that Epigenome is active**
 
@@ -53,3 +55,5 @@ Use the arrow keys to move the pin, or choose Unpin to follow the pointer.
 ## Check your result
 
 At hg38 chr6:31,498,756, the cytosines on the two paths are CM089172.1:31,450,649 and CM089191.1:31,427,295. With HG00438#1 on top, the two methylation scores are 57.14% and 65%. Reversing the row order reverses the sign of the difference. An unpaired site should never produce a paired difference.
+
+[live]: https://epigenomegateway.wustl.edu/browser/?genome=hg38&position=chr6%3A31498401-31498900#pangenome=1.eyJncmFwaCI6ImhwcmMtMi4xIiwiYXNzZW1ibHkiOiJoZzM4IiwicG9zaXRpb24iOiJjaHI2OjMxNDk4NDAxLTMxNDk4OTAwIiwibGFuZXMiOlsiSEcwMDQzOCMxIiwiSEcwMDQzOCMyIl0sIm1vZGUiOiJlcGlnZW5vbWUiLCJvdmVybGF5Ijp0cnVlLCJsYXllcnMiOltdLCJ0cmFja3MiOltdfQ

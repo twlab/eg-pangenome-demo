@@ -4,21 +4,22 @@
 
 ## Run the tested browser
 
-The screenshots and tables use [EG3 commit 370baf58c](https://github.com/twlab/eg3/tree/370baf58c441ed673e2f6c8b70b0eca41bc29854), Full edition. Use this revision to reproduce the tutorial even if your mirror is on a different release. A version number alone may identify multiple development builds.
+[Open MICB on the public site][micb] or choose a [live example by figure](examples.md). The screenshots in the walkthrough show **Full v64.12.0** in Chrome. Basic omits the Pangenome panel. Public graphs, indexes and signal files require network access, including when you run the browser locally.
 
-Use Git, Node.js 22.16 or a later 22.x release and Yarn Classic 1.22.22. Start in a clean directory.
+To run the same version on your computer, download the [Full ZIP](https://github.com/twlab/eg3/releases/download/v64.12.0/eg3-browser-64.12.0-1798859820956.zip) and its [SHA-256 file](https://github.com/twlab/eg3/releases/download/v64.12.0/eg3-browser-64.12.0-1798859820956.sha256) into a new, empty directory. From that directory, verify the archive before extracting it. These macOS and Linux commands create a local configuration for public hg38 signal tracks.
 
 ```sh
-git clone --filter=blob:none https://github.com/twlab/eg3.git
-cd eg3
-git checkout --detach 370baf58c441ed673e2f6c8b70b0eca41bc29854
-yarn install --frozen-lockfile
-yarn package:browser
-cd eg-browser
-yarn preview
+shasum -a 256 -c eg3-browser-64.12.0-1798859820956.sha256 &&
+unzip -q eg3-browser-64.12.0-1798859820956.zip &&
+printf '%s\n' '{"genomeCatalogUrl":"https://washu-track-host.s3.amazonaws.com/public/eg3/genomes/index.json"}' > browser/config.json &&
+python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
-Open the **/browser/** address printed by Vite in a current desktop browser. Choose **hg38 → Apps → Pangenome → Open at MICB**. Chrome was used for the figures. The Full build reads the graph in a worker running SQLite in WebAssembly. No EG3 account, provider credentials or custom graph server are needed.
+Open [the local browser](http://127.0.0.1:8000/browser/) and choose **hg38 → Apps → Pangenome → Open at MICB**. To replay a guide link locally, replace only `https://epigenomegateway.wustl.edu` with `http://127.0.0.1:8000` before opening it. Keep the entire fragment beginning with `#pangenome=`. Press Ctrl+C in the terminal to stop the server.
+
+The [original release comparison](data/inputs.json) records [EG3 commit 370baf58c](https://github.com/twlab/eg3/tree/370baf58c441ed673e2f6c8b70b0eca41bc29854). The [video notes](videos/README.md#recording-notes) identify the recording build. Those historical revisions preserve the origins of the data and videos. The [v64.12.0 release](https://github.com/twlab/eg3/releases/tag/v64.12.0) supports both exercises.
+
+From the tutorial root, run [`python3 data/check_examples.py`](data/check_examples.py) to check the figure guide and lesson links offline. It verifies the graph release, coordinates, row order, signal layers and pins encoded in each link. Opening the views still requires access to their data sources.
 
 ## Use a hosted pair
 
@@ -47,7 +48,7 @@ The bundled release 1 **MICB** shortcut uses the same small graph and computes t
 
 ## Verify the selected base
 
-[inputs.json](data/inputs.json) records the graph and index versions, checksums and assembly. The [projection test](https://github.com/twlab/eg3/blob/370baf58c441ed673e2f6c8b70b0eca41bc29854/scripts/benchmarks/hprc-projection.mjs) walks the selected subgraph to read the base at each projected contig coordinate. This check requires **local copies of the two large files** and is optional. Run it from the pinned EG3 checkout with the paths set to your copies.
+[inputs.json](data/inputs.json) records the graph and index versions, checksums and assembly. The [projection test](https://github.com/twlab/eg3/blob/370baf58c441ed673e2f6c8b70b0eca41bc29854/scripts/benchmarks/hprc-projection.mjs) walks the selected subgraph to read the base at each projected contig coordinate. This check requires **local copies of the two large files** and is optional. Run it from a source checkout of EG3 commit `370baf58c` with the paths set to your copies.
 
 ```sh
 node scripts/benchmarks/hprc-projection.mjs "$GRAPH" "$INDEX"
@@ -94,3 +95,5 @@ We thank the Human Pangenome Reference Consortium (BioProject PRJNA730823) and t
 - The Human Pangenome Reference Consortium provides the [release 2 Minigraph-Cactus v2.1 GRCh38 graph](https://s3-us-west-2.amazonaws.com/human-pangenomics/index.html?prefix=pangenomes/freeze/release2/minigraph-cactus/v2.1/hprc-v2.1-mc-grch38/). WashU provides the [separate compact path index](https://github.com/twlab/eg3/blob/370baf58c441ed673e2f6c8b70b0eca41bc29854/docs/phase-19f.md).
 - The small example uses the HPRC release 1 subset distributed with [GBZ-base](https://github.com/jltsiren/gbz-base/tree/2b230632b370ec3fb4a789059abd26960f44cd88/test-data) by Jouni Sirén and contributors. The [database packaged with EG3](https://github.com/twlab/eg3/tree/370baf58c441ed673e2f6c8b70b0eca41bc29854/eg-browser/src/components/pangenome/example) and the [upstream license](example/LICENSE.txt) are included here. We generated the separate local index with gbz-pathindex.
 - Screenshots show the [WashU Epigenome Browser](https://github.com/twlab/eg3). The [browser terms](https://github.com/twlab/eg3/blob/370baf58c441ed673e2f6c8b70b0eca41bc29854/LICENSE.txt) and upstream data terms apply to their respective resources.
+
+[micb]: https://epigenomegateway.wustl.edu/browser/?genome=hg38&position=chr6%3A31502001-31505200#pangenome=1.eyJncmFwaCI6ImhwcmMtMi4xIiwiYXNzZW1ibHkiOiJoZzM4IiwicG9zaXRpb24iOiJjaHI2OjMxNTAyMDAxLTMxNTA1MjAwIiwibGFuZXMiOlsiSEcwMDQzOCMxIiwiSEcwMDQzOCMyIl0sIm1vZGUiOiJsaW5lYXIiLCJsYXllcnMiOltdLCJ0cmFja3MiOltdfQ

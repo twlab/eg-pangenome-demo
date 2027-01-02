@@ -4,6 +4,8 @@
 
 [Play narrated video](https://www.youtube.com/watch?v=2Y5aTrf1rWY&list=PLURp6cXW8gkc&index=1) · [MP4](lesson-1.mp4) · [All lessons](README.md) · [English captions (SRT)](lesson-1.srt)
 
+**Try it live.** Start with [Human (hg38)](https://epigenomegateway.wustl.edu/browser/?genome=hg38) to practice opening the panel. To start with the graph already open, [open MICB][live] and skip to **0:22**.
+
 ## Step guide
 
 **[0:00](https://www.youtube.com/watch?v=2Y5aTrf1rWY&list=PLURp6cXW8gkc&index=1&t=0s) Follow two paths through MICB**
@@ -12,7 +14,7 @@ You’ll pan and zoom a graph linked to the main browser.
 
 **[0:04](https://www.youtube.com/watch?v=2Y5aTrf1rWY&list=PLURp6cXW8gkc&index=1&t=4s) Start with Human (hg38)**
 
-Use the Full browser. This example shows only the ruler above the graph.
+The recording shows only the ruler above the graph. You can leave the default tracks visible on the public site.
 
 **[0:09](https://www.youtube.com/watch?v=2Y5aTrf1rWY&list=PLURp6cXW8gkc&index=1&t=9s) Open Apps**
 
@@ -69,3 +71,5 @@ Keep HG00438#1 and HG00438#2 selected for the next lesson.
 ## Check your result
 
 After **Go to MICB**, the location is hg38 `chr6:31502001-31505200`. If you see a different assembly, start in Human (hg38) and use the HPRC release 2 shortcut.
+
+[live]: https://epigenomegateway.wustl.edu/browser/?genome=hg38&position=chr6%3A31502001-31505200#pangenome=1.eyJncmFwaCI6ImhwcmMtMi4xIiwiYXNzZW1ibHkiOiJoZzM4IiwicG9zaXRpb24iOiJjaHI2OjMxNTAyMDAxLTMxNTA1MjAwIiwibGFuZXMiOlsiSEcwMDQzOCMxIiwiSEcwMDQzOCMyIl0sIm1vZGUiOiJsaW5lYXIiLCJsYXllcnMiOltdLCJ0cmFja3MiOltdfQ

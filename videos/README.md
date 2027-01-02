@@ -4,11 +4,16 @@
 
 Follow the two haplotypes of HG00438 through *MICB*. Each lesson pairs on-screen prompts with AI-generated English narration. Use the step guides to jump to a particular action and check your result.
 
-**Watch offline.** Download the repository and open [videos/index.html](index.html) in your browser. Keep the MP4s and posters in the same folder. Select **English captions** below the video to read along. For other video players, each step guide links to a matching SRT file.
+**Watch offline.** Download the repository and open [videos/index.html](index.html) in your browser. Keep the MP4s and posters in the same folder. Use **Open this example in EG3** for the current lesson’s starting view when online. Select **English captions** below the video to read along. For other video players, each step guide links to a matching SRT file.
 
-**Follow along.** Use Human (hg38) in the **Full** WashU Epigenome Browser and select **Apps → Pangenome → Open at MICB** under **HPRC release 2**.
+## Follow along in the browser
 
-The [build used for the videos](../boundaries.md#run-the-tested-build) includes the controls used in all seven lessons. If your installation lacks them, follow the build instructions there. For the methylation measurements in lessons 3, 4, 6 and 7, enable the public genome catalog as described on that page. You can use the step guides, screenshots and sequence-only example even if the public tracks are unavailable.
+Open [Human (hg38) in the Full browser](https://epigenomegateway.wustl.edu/browser/?genome=hg38) and choose **Apps → Pangenome**. The public site includes the graph and methylation examples. In [v64.12.0](https://github.com/twlab/eg3/releases/tag/v64.12.0), you can start at either of two *MICB* windows.
+
+- **Lessons 1–2** use [Open at MICB](../examples.md#micb) for navigation and a substitution in a 3,200 bp window.
+- **Lessons 3–7** use [MICB insertion](../examples.md#micb-insertion) in a nearby 500 bp window. The step guides link to [Epigenome][epigenome] for lesson 3, [Walks][insertion] for lessons 4–6 and the [pinned CpG][pin] for lesson 7.
+
+The recordings reach the same 500 bp window from inside the graph via **Examples → MICB insertion**. That menu opens **Epigenome** first.
 
 | Lesson | Try it | Duration |
 | --- | --- | --- |
@@ -24,6 +29,10 @@ The [build used for the videos](../boundaries.md#run-the-tested-build) includes 
 
 These recordings use the [Full source revision](https://github.com/twlab/eg3/tree/48157de0fb082c424ac5072df1a84a0a91e732b7), the HPRC v2.1 GRCh38 graph, the matching WashU path index and saved public ONT data. The browser runs locally with only the ruler above the panel. The videos zoom into selected controls and shorten waits. CAT transcripts were not loaded. A missing CAT annotation does not mean the methylation track failed.
 
-In the example window, HG00438#1 has a 178 bp insertion. Scores use each donor contig’s cytosine positions. Only compare paired CpGs. Query results can change when upstream tracks are updated.
+In the 500 bp window, HG00438#1 has a 178 bp insertion. Scores use each donor contig’s cytosine positions. Only compare paired CpGs. Query results can change when upstream tracks are updated.
 
-[Data sources](https://github.com/twlab/eg-pangenome-analysis/blob/main/SOURCES.md) · [Reproduce Figure 1](https://github.com/twlab/eg-pangenome-analysis/tree/main/figures/figure-1)
+[Data sources](https://github.com/twlab/eg-pangenome-analysis/blob/v1.0.0/SOURCES.md) · [Reproduce Figure 1](https://github.com/twlab/eg-pangenome-analysis/tree/v1.0.0/figures/figure-1)
+
+[epigenome]: https://epigenomegateway.wustl.edu/browser/?genome=hg38&position=chr6%3A31498401-31498900#pangenome=1.eyJncmFwaCI6ImhwcmMtMi4xIiwiYXNzZW1ibHkiOiJoZzM4IiwicG9zaXRpb24iOiJjaHI2OjMxNDk4NDAxLTMxNDk4OTAwIiwibGFuZXMiOlsiSEcwMDQzOCMxIiwiSEcwMDQzOCMyIl0sIm1vZGUiOiJlcGlnZW5vbWUiLCJvdmVybGF5Ijp0cnVlLCJsYXllcnMiOltdLCJ0cmFja3MiOltdfQ
+[insertion]: https://epigenomegateway.wustl.edu/browser/?genome=hg38&position=chr6%3A31498401-31498900#pangenome=1.eyJncmFwaCI6ImhwcmMtMi4xIiwiYXNzZW1ibHkiOiJoZzM4IiwicG9zaXRpb24iOiJjaHI2OjMxNDk4NDAxLTMxNDk4OTAwIiwibGFuZXMiOlsiSEcwMDQzOCMxIiwiSEcwMDQzOCMyIl0sIndhbGsiOnsic3RhcnQiOjMxNDk4NjMxLCJlbmQiOjMxNDk4NjMxfSwibW9kZSI6IndhbGtzIiwib3ZlcmxheSI6dHJ1ZSwibGF5ZXJzIjpbXSwidHJhY2tzIjpbXX0
+[pin]: https://epigenomegateway.wustl.edu/browser/?genome=hg38&position=chr6%3A31498401-31498900#pangenome=1.eyJncmFwaCI6ImhwcmMtMi4xIiwiYXNzZW1ibHkiOiJoZzM4IiwicG9zaXRpb24iOiJjaHI2OjMxNDk4NDAxLTMxNDk4OTAwIiwibGFuZXMiOlsiSEcwMDQzOCMxIiwiSEcwMDQzOCMyIl0sImNwZyI6eyJyb3ciOjAsImtleSI6MzE0OTg3NTV9LCJtb2RlIjoiZXBpZ2Vub21lIiwib3ZlcmxheSI6dHJ1ZSwibGF5ZXJzIjpbXSwidHJhY2tzIjpbXX0
