@@ -4,11 +4,13 @@
 
 [Play narrated video](https://www.youtube.com/watch?v=k1_RM6h8TBg&list=PLURp6cXW8gkc&index=2) · [MP4](lesson-2.mp4) · [All lessons](README.md) · [English captions (SRT)](lesson-2.srt)
 
+**Try it live.** Use the [MICB example][live] at hg38 `chr6:31502001-31505200`. Start in **Linear** with HG00438#1 above HG00438#2.
+
 ## Step guide
 
 **[0:00](https://www.youtube.com/watch?v=k1_RM6h8TBg&list=PLURp6cXW8gkc&index=2&t=0s) Which haplotype carries an A instead of G?**
 
-On hg38, choose Open at MICB under HPRC release 2.
+To reach this window manually, choose **Apps → Pangenome → Open at MICB** on hg38.
 
 **[0:05](https://www.youtube.com/watch?v=k1_RM6h8TBg&list=PLURp6cXW8gkc&index=2&t=5s) Choose Tube**
 
@@ -53,3 +55,5 @@ In the next lesson you’ll compare measured sites near an insertion.
 ## Check your result
 
 At hg38 chr6:31,502,371, HG00438#1 carries A while HG00438#2 carries G. [Verify the coordinates](../reproduce.md#verify-the-selected-base).
+
+[live]: https://epigenomegateway.wustl.edu/browser/?genome=hg38&position=chr6%3A31502001-31505200#pangenome=1.eyJncmFwaCI6ImhwcmMtMi4xIiwiYXNzZW1ibHkiOiJoZzM4IiwicG9zaXRpb24iOiJjaHI2OjMxNTAyMDAxLTMxNTA1MjAwIiwibGFuZXMiOlsiSEcwMDQzOCMxIiwiSEcwMDQzOCMyIl0sIm1vZGUiOiJsaW5lYXIiLCJsYXllcnMiOltdLCJ0cmFja3MiOltdfQ

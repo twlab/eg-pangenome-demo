@@ -1,12 +1,18 @@
 # Compare two haplotypes in the WashU Epigenome Browser
 
-**Watch the [seven-part narrated video guide](videos/)** · [YouTube playlist](https://www.youtube.com/playlist?list=PLURp6cXW8gkc) · [Analysis scripts](https://github.com/twlab/eg-pangenome-analysis)
+**[Open MICB in the browser][micb]** · [Live examples by figure](examples.md) · [Seven video lessons](videos/) · [YouTube playlist](https://www.youtube.com/playlist?list=PLURp6cXW8gkc)
 
 **Which copy of the MICB region in sample HG00438 carries an A where hg38 has a G?** Open a 3,200-base window, follow both haplotypes through a human pangenome graph, then check your answer against a second graph release.
 
-Use the **Full** browser with **Apps → Pangenome** and the **HPRC release 2** shortcut. The [tested browser revision](https://github.com/twlab/eg3/tree/370baf58c441ed673e2f6c8b70b0eca41bc29854) has both. If your installation lacks either, [run the tested build](reproduce.md#run-the-tested-browser). You can follow the screenshots and [worked data](data/) without installing anything.
+The first link opens both paths in the **Full** browser. Start at [step 2](#2-read-each-row-against-the-ruler) once the rows appear. To open the panel yourself, follow step 1. No account or installation is needed. If your mirror uses Basic, use the public links here or [run the tested Full release](reproduce.md#run-the-tested-browser).
 
-**[Try the scored MICB exercise](boundaries.md#try-the-scored-example-offline)** · Why does the mean fall from 6.97% to 4.78% when both intervals contain 15 CpGs? Download [micb.html](micb.html) with **Download raw file** and open it locally. No installation, graph download or account is needed.
+| Explore | Open a live example | What to look for |
+| --- | --- | --- |
+| MICB insertion | [Walks][insertion] · [Methylation][pin] | Which CpGs enter and leave a 178 bp insertion when its boundary moves? |
+| Alu insertions | [PTPRN2][ptprn2] · [Chromosome 5][minus5] | Compare the pinned site on the two haplotypes of one donor. |
+| SVA insertion | [Chromosome 20][sva] | Follow a shared CpG across a 40 bp shift between two donors. |
+
+[Match each figure and table to the analysis code](examples.md#figures-and-tables) or [try the scored MICB exercise offline](boundaries.md#try-the-scored-example-offline).
 
 ## 1. Open MICB
 
@@ -14,7 +20,7 @@ Use the **Full** browser with **Apps → Pangenome** and the **HPRC release 2** 
 2. Choose **Apps → Pangenome**.
 3. Under **HPRC release 2 · GRCh38**, click **Open at MICB**. This jumps to `chr6:31502001-31505200` on hg38. The neighboring **Open HPRC v2.1** button keeps the current position. Save the lower **MICB** button for the release 1 exercise.
 
-![The graph picker shows Open at MICB in the release 2 row and two smaller release 1 examples below.](img/Picker.png)
+![The graph picker shows Open at MICB in the release 2 row and the MICB insertion and PTPRN2 shortcuts alongside it.](img/Picker.png)
 
 The browser reads portions of the [HPRC release 2 graph](https://s3-us-west-2.amazonaws.com/human-pangenomics/index.html?prefix=pangenomes/freeze/release2/minigraph-cactus/v2.1/hprc-v2.1-mc-grch38/) and a matching WashU path index. No whole-genome download is needed. Look for **Graph a5d9a9ec9f4e · Index v2**. The graph is Minigraph-Cactus v2.1. The index has its own format number.
 
@@ -34,11 +40,11 @@ The two rows cover different numbers of bases even though they share a horizonta
 
 ## 3. Follow a difference through two views
 
-Select **Tube**. Follow the first upward bend in the teal path near the left edge. Which path follows the gray reference there? The curves show differences for the selected paths. Their heights do not measure event length or frequency.
+Select **[Tube][tube]**. Follow the first upward bend in the teal path near the left edge. Which path follows the gray reference there? The curves show differences for the selected paths. Their heights do not measure event length or frequency.
 
 ![Only the teal HG00438#1 path bends at the first difference.](img/Tube.png)
 
-Select **Variants**. Purple marks substitutions, green insertions, red deletions and orange replacements. Closely spaced markers may overlap. Hover over the leftmost purple arc in the first sample row and read the detail below the plot.
+Select **[Variants][variants]**. Purple marks substitutions, green insertions, red deletions and orange replacements. Closely spaced markers may overlap. Hover over the leftmost purple arc in the first sample row and read the detail below the plot.
 
 ![Variants are colored by the kind of sequence change along each sample path.](img/Variants.png)
 
@@ -63,7 +69,7 @@ The [interval table](data/intervals.tsv) gives the measured spans for both relea
 
 ## 5. Compare the same locus across graph releases
 
-Choose **Change graph → Try HPRC release 1 → MICB**. Select **Variants** and inspect the first purple arc again. This small example comes with the browser. It also works if the remote graph is unavailable.
+Choose **Change graph → Try HPRC release 1 → MICB** or [open the release 1 comparison][release1]. Select **Variants** and inspect the first purple arc again. This small example comes with the browser. It also works if the remote graph is unavailable.
 
 ![In release 1 the same substitution appears on the first path. Both contig names and orientations have changed.](img/Release1.png)
 
@@ -87,7 +93,7 @@ Download this repository with **Code → Download ZIP**, then extract it. The [e
 
 ## Follow the insertion boundary
 
-[Try the separate MICB insertion exercise](boundaries.md). Return to HPRC release 2 for this comparison. It uses a different window and a newer revision than steps 1–6. Compare the [scored sites](data/micb-scored.tsv) with the [sequence-only export](data/micb-boundaries.tsv) to see how the browser treats measured zero and missing data.
+[Try the separate MICB insertion exercise](boundaries.md). Return to HPRC release 2 for this comparison. The [insertion][insertion] is in a different 500 bp window. Compare the [scored sites](data/micb-scored.tsv) with the [sequence-only export](data/micb-boundaries.tsv) to see how the browser treats measured zero and missing data.
 
 ## Troubleshooting
 
@@ -96,10 +102,20 @@ Download this repository with **Code → Download ZIP**, then extract it. The [e
 | The release 2 shortcut is missing | Choose the built-in hg38 assembly and leave Region Set View. Confirm your Full build includes the shortcut. |
 | The panel shows a coverage or zoom message | Return to **Go to MICB** for release 2 or **MICB** for the bundled example. Use a single covered interval of at most 150 kb. |
 | A hosted graph fails to open | Check the [hosting and version requirements](reproduce.md#use-a-hosted-pair). Keep graph and index versions together. Try the local pair in step 6. |
-| Reopening a session loses the graph | Reopen the preset or select the files again. The tested build keeps the graph connection in the current tab. |
+| I want to revisit a graph | Use **Share view** to copy the full link for a built-in example. The browser consumes the part after `#` on opening. For local files, keep the pair and select them again. |
 
 ## License
 
 This tutorial, its scripts and original examples are available under the [MIT License](LICENSE.txt). The bundled GBZ-base graph retains the [upstream MIT notice](example/LICENSE.txt) from Jouni Sirén and contributors. See [data and software credits](reproduce.md#data-and-software-credits) for the browser and external datasets.
 
 [Browser source](https://github.com/twlab/eg3) · [GBZ-base](https://github.com/jltsiren/gbz-base) · [Provenance and reproducibility](reproduce.md) · [Earlier 3D tutorial](https://github.com/lidaof/eg-3d-demo)
+
+[micb]: https://epigenomegateway.wustl.edu/browser/?genome=hg38&position=chr6%3A31502001-31505200#pangenome=1.eyJncmFwaCI6ImhwcmMtMi4xIiwiYXNzZW1ibHkiOiJoZzM4IiwicG9zaXRpb24iOiJjaHI2OjMxNTAyMDAxLTMxNTA1MjAwIiwibGFuZXMiOlsiSEcwMDQzOCMxIiwiSEcwMDQzOCMyIl0sIm1vZGUiOiJsaW5lYXIiLCJsYXllcnMiOltdLCJ0cmFja3MiOltdfQ
+[insertion]: https://epigenomegateway.wustl.edu/browser/?genome=hg38&position=chr6%3A31498401-31498900#pangenome=1.eyJncmFwaCI6ImhwcmMtMi4xIiwiYXNzZW1ibHkiOiJoZzM4IiwicG9zaXRpb24iOiJjaHI2OjMxNDk4NDAxLTMxNDk4OTAwIiwibGFuZXMiOlsiSEcwMDQzOCMxIiwiSEcwMDQzOCMyIl0sIndhbGsiOnsic3RhcnQiOjMxNDk4NjMxLCJlbmQiOjMxNDk4NjMxfSwibW9kZSI6IndhbGtzIiwib3ZlcmxheSI6dHJ1ZSwibGF5ZXJzIjpbXSwidHJhY2tzIjpbXX0
+[pin]: https://epigenomegateway.wustl.edu/browser/?genome=hg38&position=chr6%3A31498401-31498900#pangenome=1.eyJncmFwaCI6ImhwcmMtMi4xIiwiYXNzZW1ibHkiOiJoZzM4IiwicG9zaXRpb24iOiJjaHI2OjMxNDk4NDAxLTMxNDk4OTAwIiwibGFuZXMiOlsiSEcwMDQzOCMxIiwiSEcwMDQzOCMyIl0sImNwZyI6eyJyb3ciOjAsImtleSI6MzE0OTg3NTV9LCJtb2RlIjoiZXBpZ2Vub21lIiwib3ZlcmxheSI6dHJ1ZSwibGF5ZXJzIjpbXSwidHJhY2tzIjpbXX0
+[ptprn2]: https://epigenomegateway.wustl.edu/browser/?genome=hg38&position=chr7%3A157557784-157558383#pangenome=1.eyJncmFwaCI6ImhwcmMtMi4xIiwiYXNzZW1ibHkiOiJoZzM4IiwicG9zaXRpb24iOiJjaHI3OjE1NzU1Nzc4NC0xNTc1NTgzODMiLCJsYW5lcyI6WyJIRzAwNDM4IzIiLCJIRzAwNDM4IzEiXSwiY3BnIjp7InJvdyI6MCwia2V5IjoxNTc1NTgxNTh9LCJtb2RlIjoiZXBpZ2Vub21lIiwib3ZlcmxheSI6dHJ1ZSwibGF5ZXJzIjpbXSwidHJhY2tzIjpbXX0
+[minus5]: https://epigenomegateway.wustl.edu/browser/?genome=hg38&position=chr5%3A3994781-3995380#pangenome=1.eyJncmFwaCI6ImhwcmMtMi4xIiwiYXNzZW1ibHkiOiJoZzM4IiwicG9zaXRpb24iOiJjaHI1OjM5OTQ3ODEtMzk5NTM4MCIsImxhbmVzIjpbIkhHMDA2MjEjMSIsIkhHMDA2MjEjMiJdLCJjcGciOnsicm93IjowLCJrZXkiOjM5OTUwNzR9LCJtb2RlIjoiZXBpZ2Vub21lIiwib3ZlcmxheSI6dHJ1ZSwibGF5ZXJzIjpbXSwidHJhY2tzIjpbXX0
+[sva]: https://epigenomegateway.wustl.edu/browser/?genome=hg38&position=chr20%3A5287271-5288270#pangenome=1.eyJncmFwaCI6ImhwcmMtMi4xIiwiYXNzZW1ibHkiOiJoZzM4IiwicG9zaXRpb24iOiJjaHIyMDo1Mjg3MjcxLTUyODgyNzAiLCJsYW5lcyI6WyJIRzA0MTYwIzEiLCJIRzAwNDM4IzEiXSwiY3BnIjp7InJvdyI6MCwia2V5IjoiMTEwMjU2MTkxKzo2LzExMDI1NjE5MSs6NyJ9LCJtb2RlIjoiZXBpZ2Vub21lIiwib3ZlcmxheSI6dHJ1ZSwibGF5ZXJzIjpbXSwidHJhY2tzIjpbXX0
+[tube]: https://epigenomegateway.wustl.edu/browser/?genome=hg38&position=chr6%3A31502001-31505200#pangenome=1.eyJncmFwaCI6ImhwcmMtMi4xIiwiYXNzZW1ibHkiOiJoZzM4IiwicG9zaXRpb24iOiJjaHI2OjMxNTAyMDAxLTMxNTA1MjAwIiwibGFuZXMiOlsiSEcwMDQzOCMxIiwiSEcwMDQzOCMyIl0sIm1vZGUiOiJ0dWJlIiwib3ZlcmxheSI6ZmFsc2UsImxheWVycyI6W10sInRyYWNrcyI6W119
+[variants]: https://epigenomegateway.wustl.edu/browser/?genome=hg38&position=chr6%3A31502001-31505200#pangenome=1.eyJncmFwaCI6ImhwcmMtMi4xIiwiYXNzZW1ibHkiOiJoZzM4IiwicG9zaXRpb24iOiJjaHI2OjMxNTAyMDAxLTMxNTA1MjAwIiwibGFuZXMiOlsiSEcwMDQzOCMxIiwiSEcwMDQzOCMyIl0sIm1vZGUiOiJ2YXJpYW50cyIsIm92ZXJsYXkiOmZhbHNlLCJsYXllcnMiOltdLCJ0cmFja3MiOltdfQ
+[release1]: https://epigenomegateway.wustl.edu/browser/?genome=hg38&position=chr6%3A31502001-31505200#pangenome=1.eyJncmFwaCI6ImV4YW1wbGUtMSIsImFzc2VtYmx5IjoiaGczOCIsInBvc2l0aW9uIjoiY2hyNjozMTUwMjAwMS0zMTUwNTIwMCIsImxhbmVzIjpbIkhHMDA0MzgjMSIsIkhHMDA0MzgjMiJdLCJtb2RlIjoidmFyaWFudHMiLCJvdmVybGF5IjpmYWxzZSwibGF5ZXJzIjpbXSwidHJhY2tzIjpbXX0

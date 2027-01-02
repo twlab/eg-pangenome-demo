@@ -4,9 +4,9 @@
 
 [Play narrated video](https://www.youtube.com/watch?v=T1jBEpO8DWM&list=PLURp6cXW8gkc&index=7) · [MP4](lesson-7.mp4) · [All lessons](README.md) · [English captions (SRT)](lesson-7.srt)
 
-## Step guide
+**Try it live.** Open the [MICB insertion][live] in **Epigenome**. The shared CpG at hg38 chr6:31,498,756 is pinned. Skip to **0:05**. To practice pinning it yourself, choose **Unpin** first.
 
-Start with **Examples → MICB insertion** in HPRC release 2. Return to **Epigenome** as shown in [lesson 3](lesson-3.md).
+## Step guide
 
 **[0:00](https://www.youtube.com/watch?v=T1jBEpO8DWM&list=PLURp6cXW8gkc&index=7&t=0s) Pin a shared CpG near the MICB insertion**
 
@@ -51,3 +51,5 @@ Keep the table with the figure so you can check the scores later.
 ## Check your result
 
 Open the link in a new tab and check the pin at hg38 chr6:31,498,756. With HG00438#1 first, the [paired scores](lesson-3.md) in this example are 57.14% and 65%. Their difference is −7.86 percentage points. Check the same values in the exported figure and CpG table.
+
+[live]: https://epigenomegateway.wustl.edu/browser/?genome=hg38&position=chr6%3A31498401-31498900#pangenome=1.eyJncmFwaCI6ImhwcmMtMi4xIiwiYXNzZW1ibHkiOiJoZzM4IiwicG9zaXRpb24iOiJjaHI2OjMxNDk4NDAxLTMxNDk4OTAwIiwibGFuZXMiOlsiSEcwMDQzOCMxIiwiSEcwMDQzOCMyIl0sImNwZyI6eyJyb3ciOjAsImtleSI6MzE0OTg3NTV9LCJtb2RlIjoiZXBpZ2Vub21lIiwib3ZlcmxheSI6dHJ1ZSwibGF5ZXJzIjpbXSwidHJhY2tzIjpbXX0

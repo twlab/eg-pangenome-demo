@@ -4,11 +4,13 @@
 
 [Play narrated video](https://www.youtube.com/watch?v=GaKUXsaRk0E&list=PLURp6cXW8gkc&index=5) · [MP4](lesson-5.mp4) · [All lessons](README.md) · [English captions (SRT)](lesson-5.srt)
 
+**Try it live.** Open the [MICB insertion][live] in **Walks**. Choose **Count walks** to display the nine routes. If you just completed lesson 4, select **Walk support** to return to the grid.
+
 ## Step guide
 
 **[0:00](https://www.youtube.com/watch?v=GaKUXsaRk0E&list=PLURp6cXW8gkc&index=5&t=0s) How many paths share this insertion?**
 
-In HPRC release 2, choose Examples → MICB insertion, then open Walks.
+Check that the region is hg38 `chr6:31498401-31498900` and **Walks** is active.
 
 **[0:05](https://www.youtube.com/watch?v=GaKUXsaRk0E&list=PLURp6cXW8gkc&index=5&t=5s) Choose Count walks**
 
@@ -45,3 +47,5 @@ The table lists each route and its support in this graph sample.
 ## Check your result
 
 The nine rows account for all 462 spanning paths. Of these, 365 take the direct route and 97 carry extra sequence. The three-base node appears on 63 paths, including all 32 that follow the full HG00438#1 route. Look down the highlighted column to find the other routes that use this node.
+
+[live]: https://epigenomegateway.wustl.edu/browser/?genome=hg38&position=chr6%3A31498401-31498900#pangenome=1.eyJncmFwaCI6ImhwcmMtMi4xIiwiYXNzZW1ibHkiOiJoZzM4IiwicG9zaXRpb24iOiJjaHI2OjMxNDk4NDAxLTMxNDk4OTAwIiwibGFuZXMiOlsiSEcwMDQzOCMxIiwiSEcwMDQzOCMyIl0sIndhbGsiOnsic3RhcnQiOjMxNDk4NjMxLCJlbmQiOjMxNDk4NjMxfSwibW9kZSI6IndhbGtzIiwib3ZlcmxheSI6dHJ1ZSwibGF5ZXJzIjpbXSwidHJhY2tzIjpbXX0

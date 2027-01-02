@@ -6,11 +6,13 @@
 
 **[Try all 18 shifts with measured scores](../boundaries.md#try-the-scored-example-offline)** · Open the [single-file exercise](../micb.html) locally and compare the 15 CpGs at 0 and −8 bp.
 
+**Try it live.** Open the [MICB insertion][live] in **Walks**. The starting boundary is already selected. Choose **Count walks → Boundaries** to compare placements.
+
 ## Step guide
 
 **[0:00](https://www.youtube.com/watch?v=M3dBtrKrhIE&list=PLURp6cXW8gkc&index=4&t=0s) Can the same CpG count hide a change?**
 
-Use HPRC release 2. Choose Examples → MICB insertion, then open Walks.
+The recording uses **Examples → MICB insertion → Walks**. The opening panel’s **MICB insertion** shortcut takes you straight to Walks.
 
 **[0:06](https://www.youtube.com/watch?v=M3dBtrKrhIE&list=PLURp6cXW8gkc&index=4&t=6s) Check the base before the insertion**
 
@@ -66,4 +68,6 @@ Report the boundary with the mean so others can reproduce the comparison.
 
 ## Check your result
 
-At −8, 13 sites stay inside, two enter and two leave. At −7 the count falls to 14. [Check your export](../boundaries.md#check-the-export-offline) or [reproduce the two placements](https://github.com/twlab/eg-pangenome-analysis/tree/main/tables/table-11).
+At −8, 13 sites stay inside, two enter and two leave. At −7 the count falls to 14. [Check your export](../boundaries.md#check-the-export-offline) or [reproduce the two placements](https://github.com/twlab/eg-pangenome-analysis/tree/v1.0.0/tables/table-11).
+
+[live]: https://epigenomegateway.wustl.edu/browser/?genome=hg38&position=chr6%3A31498401-31498900#pangenome=1.eyJncmFwaCI6ImhwcmMtMi4xIiwiYXNzZW1ibHkiOiJoZzM4IiwicG9zaXRpb24iOiJjaHI2OjMxNDk4NDAxLTMxNDk4OTAwIiwibGFuZXMiOlsiSEcwMDQzOCMxIiwiSEcwMDQzOCMyIl0sIndhbGsiOnsic3RhcnQiOjMxNDk4NjMxLCJlbmQiOjMxNDk4NjMxfSwibW9kZSI6IndhbGtzIiwib3ZlcmxheSI6dHJ1ZSwibGF5ZXJzIjpbXSwidHJhY2tzIjpbXX0
